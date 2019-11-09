@@ -1,0 +1,343 @@
+# Master List
+ Item Name                   | Source                             | Classes
+-----------------------------+------------------------------------+---------------------------------------------------------
+ Aged Core Leather Gloves    | Molten Core                        | Rogue (Dagger)
+ Arcanist Bindings           | Molten Core                        | Mage
+ Arcanist Boots              | Molten Core - Lucifron             | Mage
+ Arcanist Crown              | Molten Core - Garr                 | Mage
+ Aurastone Hammer            | Molten Core - Garr                 | Resto Druid
+ Azuresong Mageblade         | Molten Core - Golemagg             | Holy Paladin, Warlock, Mage
+ Ban'thok Sash               | BRD - Ok'thor the Breaker          | Mage
+ Band of Accuria             | Molten Core - Ragnaros             | Tank Warrior, Feral Druid, Rogue
+ Benediction                 | Molten Core - Majordomo            | Holy Priest
+ Black Dragonscale Boots     | BoE - Leatherworking               | Warrior
+ Black Dragonscale Leggings  | BoE - Leatherworking               | Warrior
+ Black Dragonscale Shoulders | BoE - Leatherworking               | Warrior
+ Blackhand's Breadth         | UBRS - Quest                       | Warrior, Rogue, Feral Druid
+ Blackstone Ring             | Maraudon - Princess                | Tank Warrior
+ Bloodfang Hood              | Onyxia's Lair - Onxyia             | Rogue
+ Bloodfang Pants             | Molten Core - Ragnaros             | Rogue
+ Bonecreeper Stylus          | Scholomance - Darkmaster Gandling  | Mage
+ Boots of Prophecy           | Molten Core - Shazzrah             | Holy Priest
+ Boots of the Full Moon      | DM:N - Captain Kromcrush           | Holy Paladin
+ Boreal Mantle               | BRD - Warder Stilgiss              | Mage
+ Bracers of Might            | Molten Core                        | Tank Warrior
+ Bracers of the Eclipse      | DM:W - Prince Tortheldrinin        | Rogue
+ Breastplate of Might        | Molten Core - Golemagg             | Tank Warrior
+ Briarwood Reed              | UBRS - Jed                         | Holy Paladin, Holy Priest, Mage
+ Brightly Glowing Stone      | DM:N - King Gordok                 | Holy Paladin
+ Brutality Blade             | Molten Core - Garr                 | Warrior, Rogue (Sword)
+ Cadaverous Armor            | Scholomance                        | Feral Druid
+ Cape of the Black Baron     | Stratholme UD - Baron Rivendare    | Warrior, Rogue
+ Cauterizing Band            | Molten Core - Majordomo            | Resto Druid, Holy Paladin, Holy Priest
+ Cenarion Belt               | Molten Core - BoE Trash            | Resto Druid
+ Cenarion Boots              | Molten Core - Lucifron             | Resto Druid
+ Choker of Enlightenment     | Molten Core - Lucifron             | Mage
+ Choker of the Fire Lord     | Molten Core - Ragnaros             | Resto Druid, Mage, Holy Priest, Warlock, Holy Paladin
+ Cloak of the Cosmos         | DM:W - Immol'thar                  | Holy Priest
+ Cloak of the Shrouded Mists | Molten Core - Ragnaros             | Tank Warrior, Feral Druid
+ Cloudrunner Girdle          | BRD - Quartermaster Zigris         | Feral Druid
+ Core Hound Tooth            | Molten Core - Majordomo            | Rogue (Dagger), Feral Druid
+ Counterattack Lodestone     | DM:N - Tribute                     | Feral Druid
+ Deathbringer                | Onyxia's Lair - Onxyia             | Warrior (Human)
+ Devilsaur Gauntlets         | BoE - Leatherworking               | Feral Druid
+ Devilsaur Leggings          | BoE - Leatherworking               | Feral Druid
+ Dragon Finger of Healing    | BoE - World                        | Resto Druid, Holy Paladin, Holy Priest
+ Drakestone of Shadow Wrath  | Sunken Temple                      | Warlock
+ Drillborer Disk             | Molten Core - Garr                 | Tank Warrior
+ Edgemaster's Handguards     | BoE - World                        | Warrior (Non-Human)
+ Eye of the Beast            | LBRS - Quest                       | Warlock
+ Felcloth Gloves             | BoE - Tailoring                    | Warlock
+ Felcloth Shoulders          | BoE - Tailoring                    | Warlock
+ Flarecore Wraps             | BoE - Crafted                      | Resto Druid, Holy Priest
+ Force of Will               | BRD - Emperor                      | Tank Warrior
+ Gauntlets of Might          | Molten Core - Lucifron             | Tank Warrior
+ Gloves of Prophecy          | Molten Core - Gehennas             | Holy Priest
+ Glowstar Rod of Healing     | BoE - World                        | Resto Druid, Holy Paladin, Holy Priest
+ Halo of Transcendence       | Onyxia's Lair - Onxyia             | Holy Priest
+ Hand of Justice             | BRD - General Angerforge           | Warrior, Tank Warrior, Rogue
+ Hands of Power              | LBRS - Quartermaster Zigris        | Mage
+ Hands of the Exalted Herald | BRD                                | Resto Druid
+ Harmonious Gauntlets        | DM:N - King Gordok                 | Holy Paladin
+ Helm of Might               | Molten Core - Garr                 | Tank Warrior
+ Hide of the Wild            | BoE - Crafted                      | Resto Druid, Holy Paladin, Holy Priest
+ Insightful Hood             | DM:N - Cho'Rush the Observer       | Holy Paladin
+ Leggings of Transcendence   | Molten Core - Ragnaros             | Holy Priest
+ Legplates of Wrath          | Molten Core - Ragnaros             | Tank Warrior
+ Lionheart Helm              | BoE - Blacksmithing                | Warrior
+ Loomguard Armbraces         | Scholomance - Kirtonos the Herald  | Holy Paladin
+ Maleki's Footwraps          | Stratholme - Maleki the Pallid     | Warlock
+ Mana Igniting Cord          | Molten Core                        | Warlock, Mage
+ Mantle of Prophecy          | Molten Core - Sulfuron Harbinger   | Holy Priest
+ Manual Crowd Pummeler       | Gnomeregan - Crowd Pummeler 9-60   | Feral Druid
+ Mark of the Dragon Lord     | LBRS - Overlord Wyrmthalak         | Resto Druid
+ Nemesis Leggings            | Molten Core - Ragnaros             | Warlock
+ Nemesis Skullcap            | Onyxia's Lair - Onxyia             | Warlock
+ Netherwind Pants            | Molten Core - Ragnaros             | Mage
+ Nightslayer Belt            | Molten Core                        | Rogue
+ Nightslayer Boots           | Molten Core - Shazzrah             | Rogue
+ Nightslayer Chestpiece      | Molten Core - Golemagg             | Rogue
+ Nightslayer Gloves          | Molten Core - Gehennas             | Rogue (Sword)
+ Nightslayer Shoulder Pads   | Molten Core - Sulfuron Harbinger   | Rogue
+ Onslaught Girdle            | Molten Core - Ragnaros             | Warrior, Tank Warrior
+ Onyxia Tooth Pendant        | Onyxia's Lair - Onyxia             | Warrior, Tank Warrior, Feral Druid, Rogue
+ Painweaver Band             | UBRS - General Drakkisath          | Warrior
+ Pauldrons of Might          | Molten Core - Sulfuron Harbinger   | Tank Warrior
+ Perdition's Blade           | Molten Core - Ragnaros             | Rogue (Dagger)
+ Quel'Serrar                 | Quest - The Forging of Quel'Serrar | Tank Warrior
+ Quick Strike Ring           | Molten Core                        | Warrior, Feral Druid
+ Ring of Spell Power         | Molten Core                        | Warlock, Mage
+ Robe of Volatile Power      | Molten Core                        | Holy Paladin, Warlock
+ Robe of the Archmage        | BoP - Tailoring                    | Mage
+ Robes of the Exalted        | Stratholme UD - Baron Rivendare    | Resto Druid, Holy Priest
+ Royal Seal of Eldre'Thalas  | AH - DM Quest                      | Resto Druid, Holy Priest
+ Sabatons of Might           | Molten Core - Gehennas             | Tank Warrior
+ Salamander Scale Pants      | Molten Core                        | Holy Paladin
+ Sapphiron Drape             | Onyxia's Lair - Onxyia             | Resto Druid, Warlock, Mage
+ Savage Gladiator Chain      | BRD - Gorosh the Dervish           | Warrior
+ Shard of the Scale          | Onyxia's Lair - Onxyia             | Resto Druid, Holy Paladin, Holy Priest
+ Skul's Ghastly Touch        | Stratholme - Skul                  | Warlock
+ Songstone of Ironforge      | BRD - Quest                        | Mage
+ Spirit of Aquementas        | Quest - It's Dangerous to Go Alone | Mage
+ Staff of Dominance          | Molten Core - Golemagg             | Resto Druid
+ Star of Mystaria            | Stratholme                         | Mage
+ Stormrage Cover             | Onyxia's Lair - Onxyia             | Resto Druid
+ Stormrage Legguards         | Molten Core - Ragnaros             | Resto Druid
+ Striker's Mark              | Molten Core - Magmadar             | Warrior, Tank Warrior, Rogue
+ Sublime Wristguards         | DM:N                               | Warlock
+ Swiftwalker Boots           | BRD                                | Feral Druid
+ TODO                        | TODO - TODO                        | Resto Druid, Holy Paladin, Warrior (Human), Feral Druid
+ Talisman of Ephemeral Power | Molten Core                        | Warlock, Mage
+ Tarnished Elven Ring        | DM:N - Tribute                     | Rogue
+ Tome of Knowledge           | Stratholme - Archivist Galford     | Feral Druid
+ Truefaith Vestments         | BoP - Tailoring                    | Holy Priest
+ Truestrike Shoulders        | UBRS - Pyroguard Emberseer         | Feral Druid
+ Vambraces of Prophecy       | Molten Core                        | Holy Priest
+ Vis'kag the Bloodletter     | Onyxia's Lair - Onxyia             | Warrior (Non-Human), Rogue (Sword)
+ Whipvine Cord               | DM:E - Alzzin the Wildshaper       | Holy Priest
+ Wild Growth Spaulders       | Molten Core - Majordomo            | Resto Druid, Holy Paladin
+ Wizard's Hand of Healing    | BoE - World                        | Resto Druid, Holy Paladin, Holy Priest
+ Wolfshead Helm              | BoE - Leatherworking               | Feral Druid
+ Wristguards of Stability    | Molten Core                        | Warrior, Feral Druid
+ x of Shadow Wrath           | BoE - World                        | Warlock
+
+
+# Tank Warrior
+ Slot     | Spec   | Item Name                   | Source                             | Comment
+----------+--------+-----------------------------+------------------------------------+------------------------------------------------------------------
+ Head     |        | Helm of Might               | Garr - Molten Core                 |
+ Neck     |        | Onyxia Tooth Pendant        | Onyxia - Onyxia's Lair             |
+ Shoulder |        | Pauldrons of Might          | Sulfuron Harbinger - Molten Core   |
+ Back     |        | Cloak of the Shrouded Mists | Ragnaros - Molten Core             |
+ Chest    |        | Breastplate of Might        | Golemagg - Molten Core             |
+ Wrist    |        | Bracers of Might            | Molten Core                        | If you're missing hit rating Can Battleborn Armbracer be usefull
+ Hands    |        | Gauntlets of Might          | Lucifron - Molten Core             |
+ Waist    |        | Onslaught Girdle            | Ragnaros - Molten Core             |
+ Legs     |        | Legplates of Wrath          | Ragnaros - Molten Core             |
+ Feet     |        | Sabatons of Might           | Gehennas - Molten Core             | Bloodmail can replace it if you're missing Hit rating
+ Finger   |        | Band of Accuria             | Ragnaros - Molten Core             |
+          |        | Blackstone Ring             | Princess - Maraudon                |
+ Trinket  |        | Hand of Justice             | General Angerforge - BRD           |
+          |        | Force of Will               | Emperor - BRD                      | Replace it with Mark of the chosen or Blackhands Breadth
+ Weapon   |        | Quel'Serrar                 | The Forging of Quel'Serrar - Quest |
+ Shield   |        | Drillborer Disk             | Garr - Molten Core                 | Draconian Deflactor is great for tanking fire damage
+ Ranged   |        | Striker's Mark              | Magmadar - Molten Core             |
+
+
+# Holy Priest
+ Slot     | Spec   | Item Name                  | Source                           | Comment
+----------+--------+----------------------------+----------------------------------+--------------------------------------------
+ Head     |        | Halo of Transcendence      | Onxyia - Onyxia's Lair           |
+ Neck     |        | Choker of the Fire Lord    | Ragnaros - Molten Core           |
+ Shoulder |        | Mantle of Prophecy         | Sulfuron Harbinger - Molten Core | Not that great, but there’s nothing better
+ Back     |        | Hide of the Wild           | Crafted - BoE                    |
+          |        | Cloak of the Cosmos        | Immol'thar - DM:W                |
+ Chest    |        | Truefaith Vestments        | Tailoring - BoP                  |
+          |        | Robes of the Exalted       | Baron Rivendare - Stratholme UD  |
+ Wrist    |        | Vambraces of Prophecy      | Molten Core                      |
+          |        | Flarecore Wraps            | Crafted - BoE                    |
+ Hands    |        | Gloves of Prophecy         | Gehennas - Molten Core           |
+ Waist    |        | Whipvine Cord              | Alzzin the Wildshaper - DM:E     |
+ Legs     |        | Leggings of Transcendence  | Ragnaros - Molten Core           |
+ Feet     |        | Boots of Prophecy          | Shazzrah - Molten Core           |
+ Finger   |        | Cauterizing Band           | Majordomo - Molten Core          |
+          |        | Cauterizing Band           | Majordomo - Molten Core          |
+ Trinket  |        | Royal Seal of Eldre'Thalas | DM Quest - AH                    |
+          |        | Shard of the Scale         | Onxyia - Onyxia's Lair           |
+          |        | Briarwood Reed             | Jed - UBRS                       |
+ Weapon   |        | Benediction                | Majordomo - Molten Core          |
+ Ranged   |        | Dragon Finger of Healing   | World - BoE                      |
+          |        | Glowstar Rod of Healing    | World - BoE                      |
+          |        | Wizard's Hand of Healing   | World - BoE                      |
+
+
+# Warrior
+ Slot     | Spec      | Item Name                   | Source                          | Comment
+----------+-----------+-----------------------------+---------------------------------+-----------
+ Head     |           | Lionheart Helm              | Blacksmithing - BoE             |
+ Neck     |           | Onyxia Tooth Pendant        | Onxyia - Onyxia's Lair          |
+ Shoulder |           | Black Dragonscale Shoulders | Leatherworking - BoE            |
+ Back     |           | Cape of the Black Baron     | Baron Rivendare - Stratholme UD |
+ Chest    |           | Savage Gladiator Chain      | Gorosh the Dervish - BRD        |
+ Wrist    |           | Wristguards of Stability    | Molten Core                     |
+ Hands    | Non-Human | Edgemaster's Handguards     | World - BoE                     |
+          | Human     | TODO                        | TODO - TODO                     | TODO
+ Waist    |           | Onslaught Girdle            | Ragnaros - Molten Core          |
+ Legs     |           | Black Dragonscale Leggings  | Leatherworking - BoE            |
+ Feet     |           | Black Dragonscale Boots     | Leatherworking - BoE            |
+ Finger   |           | Quick Strike Ring           | Molten Core                     |
+          |           | Painweaver Band             | General Drakkisath - UBRS       |
+ Trinket  |           | Blackhand's Breadth         | Quest - UBRS                    |
+          |           | Hand of Justice             | General Angerforge - BRD        |
+ Weapon   | Non-Human | Vis'kag the Bloodletter     | Onxyia - Onyxia's Lair          | Main-Hand
+          | Human     | Deathbringer                | Onxyia - Onyxia's Lair          | Main-Hand
+          |           | Brutality Blade             | Garr - Molten Core              | Off-Hand
+ Ranged   |           | Striker's Mark              | Magmadar - Molten Core          |
+
+
+# Resto Druid
+ Slot     | Spec   | Item Name                   | Source                          | Comment
+----------+--------+-----------------------------+---------------------------------+------------
+ Head     |        | Stormrage Cover             | Onxyia - Onyxia's Lair          |
+ Neck     |        | Choker of the Fire Lord     | Ragnaros - Molten Core          |
+ Shoulder |        | Wild Growth Spaulders       | Majordomo - Molten Core         |
+ Back     |        | Hide of the Wild            | Crafted - BoE                   |
+          |        | Sapphiron Drape             | Onxyia - Onyxia's Lair          |
+ Chest    |        | Robes of the Exalted        | Baron Rivendare - Stratholme UD |
+ Wrist    |        | Flarecore Wraps             | Crafted - BoE                   |
+ Hands    |        | Hands of the Exalted Herald | BRD                             |
+ Waist    |        | Cenarion Belt               | BoE Trash - Molten Core         |
+ Legs     |        | Stormrage Legguards         | Ragnaros - Molten Core          |
+ Feet     |        | Cenarion Boots              | Lucifron - Molten Core          |
+ Finger   |        | Cauterizing Band            | Majordomo - Molten Core         |
+          |        | Mark of the Dragon Lord     | Overlord Wyrmthalak - LBRS      |
+ Trinket  |        | Shard of the Scale          | Onxyia - Onyxia's Lair          |
+          |        | Royal Seal of Eldre'Thalas  | DM Quest - AH                   |
+ Weapon   |        | Aurastone Hammer            | Garr - Molten Core              | Main-Hand
+          |        | TODO                        | TODO - TODO                     | Off-Hand
+          |        | Staff of Dominance          | Golemagg - Molten Core          | Two-Handed
+ Ranged   |        | Dragon Finger of Healing    | World - BoE                     |
+          |        | Glowstar Rod of Healing     | World - BoE                     |
+          |        | Wizard's Hand of Healing    | World - BoE                     |
+
+
+# Holy Paladin
+ Slot     | Spec   | Item Name                | Source                            | Comment
+----------+--------+--------------------------+-----------------------------------+-----------
+ Head     |        | Insightful Hood          | Cho'Rush the Observer - DM:N      |
+ Neck     |        | Choker of the Fire Lord  | Ragnaros - Molten Core            |
+ Shoulder |        | Wild Growth Spaulders    | Majordomo - Molten Core           |
+ Back     |        | Hide of the Wild         | Crafted - BoE                     |
+ Chest    |        | Robe of Volatile Power   | Molten Core                       |
+ Wrist    |        | Loomguard Armbraces      | Kirtonos the Herald - Scholomance |
+ Hands    |        | Harmonious Gauntlets     | King Gordok - DM:N                |
+ Waist    |        | TODO                     | TODO - TODO                       | TODO
+ Legs     |        | Salamander Scale Pants   | Molten Core                       |
+ Feet     |        | Boots of the Full Moon   | Captain Kromcrush - DM:N          |
+ Finger   |        | Cauterizing Band         | Majordomo - Molten Core           |
+          |        | Cauterizing Band         | Majordomo - Molten Core           |
+ Trinket  |        | Shard of the Scale       | Onxyia - Onyxia's Lair            |
+          |        | Briarwood Reed           | Jed - UBRS                        |
+ Weapon   |        | Azuresong Mageblade      | Golemagg - Molten Core            |
+          |        | Brightly Glowing Stone   | King Gordok - DM:N                |
+ Ranged   |        | Dragon Finger of Healing | World - BoE                       |
+          |        | Glowstar Rod of Healing  | World - BoE                       |
+          |        | Wizard's Hand of Healing | World - BoE                       |
+
+
+# Mage
+ Slot     | Spec   | Item Name                   | Source                             | Comment
+----------+--------+-----------------------------+------------------------------------+-----------
+ Head     |        | Arcanist Crown              | Garr - Molten Core                 |
+ Neck     |        | Choker of the Fire Lord     | Ragnaros - Molten Core             |
+          |        | Star of Mystaria            | Stratholme                         |
+          |        | Choker of Enlightenment     | Lucifron - Molten Core             |
+ Shoulder |        | Boreal Mantle               | Warder Stilgiss - BRD              |
+ Back     |        | Sapphiron Drape             | Onxyia - Onyxia's Lair             |
+ Chest    |        | Robe of the Archmage        | Tailoring - BoP                    |
+ Wrist    |        | Arcanist Bindings           | Molten Core                        |
+ Hands    |        | Hands of Power              | Quartermaster Zigris - LBRS        |
+ Waist    |        | Mana Igniting Cord          | Molten Core                        |
+          |        | Ban'thok Sash               | Ok'thor the Breaker - BRD          |
+ Legs     |        | Netherwind Pants            | Ragnaros - Molten Core             |
+ Feet     |        | Arcanist Boots              | Lucifron - Molten Core             |
+ Finger   |        | Ring of Spell Power         | Molten Core                        |
+          |        | Ring of Spell Power         | Molten Core                        |
+          |        | Songstone of Ironforge      | Quest - BRD                        |
+ Trinket  |        | Briarwood Reed              | Jed - UBRS                         |
+          |        | Talisman of Ephemeral Power | Molten Core                        |
+ Weapon   |        | Azuresong Mageblade         | Golemagg - Molten Core             |
+          |        | Spirit of Aquementas        | It's Dangerous to Go Alone - Quest |
+ Ranged   |        | Bonecreeper Stylus          | Darkmaster Gandling - Scholomance  |
+
+
+# Feral Druid
+ Slot     | Spec   | Item Name                   | Source                           | Comment
+----------+--------+-----------------------------+----------------------------------+-------------------------------------
+ Head     |        | Wolfshead Helm              | Leatherworking - BoE             |
+ Neck     |        | Onyxia Tooth Pendant        | Onxyia - Onyxia's Lair           |
+ Shoulder |        | Truestrike Shoulders        | Pyroguard Emberseer - UBRS       |
+ Back     |        | Cloak of the Shrouded Mists | Ragnaros - Molten Core           |
+ Chest    |        | Cadaverous Armor            | Scholomance                      |
+ Wrist    |        | Wristguards of Stability    | Molten Core                      |
+ Hands    |        | Devilsaur Gauntlets         | Leatherworking - BoE             |
+ Waist    |        | Cloudrunner Girdle          | Quartermaster Zigris - BRD       |
+ Legs     |        | Devilsaur Leggings          | Leatherworking - BoE             |
+ Feet     |        | Swiftwalker Boots           | BRD                              |
+ Finger   |        | Band of Accuria             | Ragnaros - Molten Core           |
+          |        | Quick Strike Ring           | Molten Core                      |
+ Trinket  |        | Counterattack Lodestone     | Tribute - DM:N                   |
+          |        | Blackhand's Breadth         | Quest - UBRS                     |
+ Weapon   |        | Manual Crowd Pummeler       | Crowd Pummeler 9-60 - Gnomeregan | Two-Handed - Best weapon hands down
+          |        | Core Hound Tooth            | Majordomo - Molten Core          | Main-Hand - Only for trash
+          |        | Tome of Knowledge           | Archivist Galford - Stratholme   |
+ Ranged   |        | TODO                        | TODO - TODO                      | TODO
+
+
+# Rogue
+ Slot     | Spec   | Item Name                 | Source                           | Comment
+----------+--------+---------------------------+----------------------------------+-----------
+ Head     |        | Bloodfang Hood            | Onxyia - Onyxia's Lair           |
+ Neck     |        | Onyxia Tooth Pendant      | Onxyia - Onyxia's Lair           |
+ Shoulder |        | Nightslayer Shoulder Pads | Sulfuron Harbinger - Molten Core |
+ Back     |        | Cape of the Black Baron   | Baron Rivendare - Stratholme UD  |
+ Chest    |        | Nightslayer Chestpiece    | Golemagg - Molten Core           |
+ Wrist    |        | Bracers of the Eclipse    | Prince Tortheldrinin - DM:W      |
+ Hands    | Sword  | Nightslayer Gloves        | Gehennas - Molten Core           |
+          | Dagger | Aged Core Leather Gloves  | Molten Core                      |
+ Waist    |        | Nightslayer Belt          | Molten Core                      |
+ Legs     |        | Bloodfang Pants           | Ragnaros - Molten Core           |
+ Feet     |        | Nightslayer Boots         | Shazzrah - Molten Core           |
+ Finger   |        | Band of Accuria           | Ragnaros - Molten Core           |
+          |        | Tarnished Elven Ring      | Tribute - DM:N                   |
+ Trinket  |        | Hand of Justice           | General Angerforge - BRD         |
+          |        | Blackhand's Breadth       | Quest - UBRS                     |
+ Weapon   | Sword  | Vis'kag the Bloodletter   | Onxyia - Onyxia's Lair           | Main-Hand
+          | Sword  | Brutality Blade           | Garr - Molten Core               | Off-Hand
+          | Dagger | Perdition's Blade         | Ragnaros - Molten Core           |
+          | Dagger | Core Hound Tooth          | Majordomo - Molten Core          |
+ Ranged   |        | Striker's Mark            | Magmadar - Molten Core           |
+
+
+# Warlock
+ Slot     | Spec   | Item Name                   | Source                         | Comment
+----------+--------+-----------------------------+--------------------------------+----------------------------------------------
+ Head     |        | Nemesis Skullcap            | Onxyia - Onyxia's Lair         |
+ Neck     |        | Choker of the Fire Lord     | Ragnaros - Molten Core         |
+ Shoulder |        | Felcloth Shoulders          | Tailoring - BoE                |
+          |        | x of Shadow Wrath           | World - BoE                    |
+ Back     |        | x of Shadow Wrath           | World - BoE                    |
+          |        | Sapphiron Drape             | Onxyia - Onyxia's Lair         |
+ Chest    |        | Robe of Volatile Power      | Molten Core                    |
+ Wrist    |        | Sublime Wristguards         | DM:N                           |
+ Hands    |        | Felcloth Gloves             | Tailoring - BoE                |
+ Waist    |        | Mana Igniting Cord          | Molten Core                    |
+ Legs     |        | Nemesis Leggings            | Ragnaros - Molten Core         |
+ Feet     |        | Maleki's Footwraps          | Maleki the Pallid - Stratholme |
+ Finger   |        | Ring of Spell Power         | Molten Core                    |
+          |        | Ring of Spell Power         | Molten Core                    |
+ Trinket  |        | Talisman of Ephemeral Power | Molten Core                    |
+          |        | Eye of the Beast            | Quest - LBRS                   |
+ Weapon   |        | Azuresong Mageblade         | Golemagg - Molten Core         |
+          |        | Drakestone of Shadow Wrath  | Sunken Temple                  | Unrealistic: random enchant with 3.3% chance
+ Ranged   |        | Skul's Ghastly Touch        | Skul - Stratholme              |

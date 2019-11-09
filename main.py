@@ -1,0 +1,60 @@
+import csv
+import itertools
+from collections import defaultdict
+from pathlib import Path
+
+from tabulate import tabulate
+
+
+def parse_bis_lists():
+    lists = {}
+    for csv_file in Path("classes/").glob("*.csv"):
+        class_name = " ".join(reversed(csv_file.stem.split("_")))  # 'Priest_Holy.csv' -> 'Holy Priest'
+        with csv_file.open() as file:
+            reader = csv.DictReader(file)
+            lists[class_name] = list({**l, "class": class_name} for l in reader)
+    return lists
+
+
+def render_bis_list(items):
+    table = []
+    for slot_name, slot_items in itertools.groupby(items, key=lambda x: x["Slot"]):
+        for i, item in enumerate(slot_items):
+            table.append({
+                "Slot": item["Slot"] if i == 0 else "",  # only show slot name for the first item in slot
+                "Spec": item["Spec"],
+                "Item Name": item["Item Name"],
+                "Source": " - ".join(filter(lambda x: x, (item["Source"], item["Location"]))),
+                "Comment": item['Comment'],
+            })
+    return tabulate(table, headers="keys", tablefmt="presto")
+
+
+def render_master_list(bis_lists):
+    all_items = defaultdict(list)
+    for item in itertools.chain.from_iterable(bis_lists.values()):
+        all_items[item["Item Name"]].append(item)
+    table = []
+    for item_name, items in all_items.items():
+        table.append({
+            "Item Name": item_name,
+            "Source": " - ".join(filter(lambda x: x, (items[0]["Location"], items[0]["Source"]))),
+            "Classes": ", ".join({f"{i['class']} ({i['Spec']})" if i["Spec"] else i['class'] for i in items}),
+            #"Comment": ""  # insert table column for entering manual comment
+        })
+    return tabulate(sorted(table, key=lambda x: x["Item Name"]), headers="keys", tablefmt="presto")
+
+
+def main():
+    bis_lists = parse_bis_lists()
+
+    print("# Master List")
+    print(render_master_list(bis_lists))
+
+    for class_name, bis_items in bis_lists.items():
+        print(f"\n\n# {class_name}")
+        print(render_bis_list(bis_items))
+
+
+if __name__ == '__main__':
+    main()
