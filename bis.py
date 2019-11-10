@@ -1,5 +1,6 @@
 import csv
 import itertools
+import sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -7,8 +8,12 @@ from tabulate import tabulate
 
 
 def parse_bis_lists():
+    try:
+        path = Path(sys.argv[1])
+    except IndexError:
+        path = Path.cwd()
     lists = {}
-    for csv_file in sorted(Path.cwd().glob("*.csv")):
+    for csv_file in sorted(path.glob("*.csv")):
         class_name = " ".join(reversed(csv_file.stem.split("_")))  # 'Priest_Holy.csv' -> 'Holy Priest'
         with csv_file.open() as file:
             dialect = csv.Sniffer().sniff(file.read(1024))
