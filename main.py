@@ -25,9 +25,9 @@ def render_bis_list(items):
                 "Spec": item["Spec"],
                 "Item Name": item["Item Name"],
                 "Source": " - ".join(filter(lambda x: x, (item["Source"], item["Location"]))),
-                "Comment": item['Comment'],
+                "Comment": item["Comment"],
             })
-    return tabulate(table, headers="keys", tablefmt="presto")
+    return tabulate(table, headers="keys", tablefmt="github")
 
 
 def render_master_list(bis_lists):
@@ -39,20 +39,20 @@ def render_master_list(bis_lists):
         table.append({
             "Item Name": item_name,
             "Source": " - ".join(filter(lambda x: x, (items[0]["Location"], items[0]["Source"]))),
-            "Classes": ", ".join({f"{i['class']} ({i['Spec']})" if i["Spec"] else i['class'] for i in items}),
+            "Classes": ", ".join({" ".join(filter(lambda x: x, (i["Spec"], i["class"]))) for i in items}),
             #"Comment": ""  # insert table column for entering manual comment
         })
-    return tabulate(sorted(table, key=lambda x: x["Item Name"]), headers="keys", tablefmt="presto")
+    return tabulate(sorted(table, key=lambda x: x["Item Name"]), headers="keys", tablefmt="github")
 
 
 def main():
     bis_lists = parse_bis_lists()
-
     print("# Master List")
     print(render_master_list(bis_lists))
-
+    print("---")
     for class_name, bis_items in bis_lists.items():
-        print(f"\n\n# {class_name}")
+        print()
+        print(f"# {class_name}")
         print(render_bis_list(bis_items))
 
 
