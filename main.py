@@ -8,10 +8,12 @@ from tabulate import tabulate
 
 def parse_bis_lists():
     lists = {}
-    for csv_file in Path("classes/").glob("*.csv"):
+    for csv_file in sorted(Path.cwd().glob("*.csv")):
         class_name = " ".join(reversed(csv_file.stem.split("_")))  # 'Priest_Holy.csv' -> 'Holy Priest'
         with csv_file.open() as file:
-            reader = csv.DictReader(file)
+            dialect = csv.Sniffer().sniff(file.read(1024))
+            file.seek(0)
+            reader = csv.DictReader(file, dialect=dialect)
             lists[class_name] = list({**l, "class": class_name} for l in reader)
     return lists
 
