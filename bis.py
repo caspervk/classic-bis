@@ -1,6 +1,7 @@
 import csv
 import itertools
 import sys
+import urllib.parse
 from collections import defaultdict
 from pathlib import Path
 
@@ -30,7 +31,7 @@ def render_bis_list(items):
             table.append({
                 "Slot": item["Slot"] if i == 0 else "",  # only show slot name for the first item in slot
                 "Spec": item["Spec"],
-                "Item Name": item["Item Name"],
+                "Item Name": wowhead_link(item["Item Name"]),
                 "Source": " - ".join(filter(None, (item["Source"], item["Location"]))),
                 "Comment": item["Comment"],
             })
@@ -44,12 +45,17 @@ def render_master_list(bis_lists):
     table = []
     for item_name, items in all_items.items():
         table.append({
-            "Item Name": item_name,
+            "Item Name": wowhead_link(item_name),
             "Source": " - ".join(filter(None, (items[0]["Location"], items[0]["Source"]))),
             "Classes": ", ".join(sorted({" ".join(filter(None, (i["Spec"], i["class"]))) for i in items})),
             #"Comment": ""  # insert table column for entering manual comment
         })
     return tabulate(sorted(table, key=lambda x: x["Item Name"]), headers="keys", tablefmt="github")
+
+
+def wowhead_link(item_name):
+    params = urllib.parse.urlencode({"q": item_name})
+    return f"[{item_name}](https://classic.wowhead.com/search?{params})"
 
 
 def main():
