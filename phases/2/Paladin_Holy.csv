@@ -6,7 +6,7 @@ Back;;Hide of the Wild;BoE;Crafted;
 Chest;;Robe of Volatile Power;Molten Core;;
 Wrist;;Loomguard Armbraces;Scholomance;Kirtonos the Herald;
 Hands;;Harmonious Gauntlets;DM:N;King Gordok;
-Waist;;TODO;TODO;TODO;TODO
+Waist;;Loomguard Armbraces;Scholomance;Kirtonos the Herald;
 Legs;;Salamander Scale Pants;Molten Core;;
 Feet;;Boots of the Full Moon;DM:N;Captain Kromcrush;
 Finger;;Cauterizing Band;Molten Core;Majordomo;
@@ -15,6 +15,4 @@ Trinket;;Shard of the Scale;Onyxia's Lair;Onxyia;
 Trinket;;Briarwood Reed;UBRS;Jed;
 Weapon;;Azuresong Mageblade;Molten Core;Golemagg;
 Weapon;;Brightly Glowing Stone;DM:N;King Gordok;
-Ranged;;Dragon Finger of Healing;BoE;World;
-Ranged;;Glowstar Rod of Healing;BoE;World;
-Ranged;;Wizard's Hand of Healing;BoE;World;
+Libram;;;;;Coming phase 5
