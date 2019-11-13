@@ -6,7 +6,7 @@ Check out the [wiki](https://git.caspervk.net/caspervk/classic-bis/wiki) for the
 git clone git@git.caspervk.net:caspervk/classic-bis.git
 cd classic-bis
 git clone git@git.caspervk.net:caspervk/classic-bis.wiki.git wiki
-python3 bis.py phases/2 > wiki/Phase-2.md
+python3 bis.py bis-lists/phase-2 bis-lists/priorities.csv > wiki/Phase-2.md
 cd wiki/
 git commit -a -m "Update Phase 2"
 git push
