@@ -18,8 +18,8 @@ Finger;;Band of Accuria;Molten Core;Ragnaros;
 Finger;;Painweaver Band;UBRS;General Drakkisath;
 Trinket;;Blackhand's Breadth;UBRS;Quest;
 Trinket;;Hand of Justice;BRD;General Angerforge;
-Weapon;Non-Human;Deathbringer;Onyxia's Lair;Onxyia;Main-Hand
-Weapon;Human;Vis'kag the Bloodletter;Onyxia's Lair;Onxyia;Main-Hand
+Weapon;(choice);Deathbringer;Onyxia's Lair;Onxyia;Main-Hand
+Weapon;(choice);Vis'kag the Bloodletter;Onyxia's Lair;Onxyia;Main-Hand
 Weapon;;Brutality Blade;Molten Core;Garr;Off-Hand
-Ranged;Non-Human;Striker's Mark;Molten Core;Magmadar;
-Ranged;Human;Blastershot Launcher;Molten Core;Golemagg;
+Weapon;Arms;Bonereaver's Edge;Molten Core;Ragnaros;Two-Handed
+Ranged;;Striker's Mark;Molten Core;Magmadar;
