@@ -1,18 +1,18 @@
-Slot;Spec;Item Name;Location;Source;Comment
-Head;;Giantstalker's Helmet;Molten Core;Garr;
-Neck;;Onyxia Tooth Pendant;Onyxia's Lair;Onxyia;
-Shoulder;;Giantstalker's Epaulets;Molten Core;Sulfuron Harbinger;
-Back;;Cloak of the Shrouded Mists;Molten Core;Ragnaros;
-Chest;;Giantstalker's Breastplate;Molten Core;Golemagg;
-Wrist;;Giantstalker's Bracers;Molten Core;Trash BoE;
-Hands;;Giantstalker's Gloves;Molten Core;Shazzrah;
-Waist;;Giantstalker's Belt;Molten Core;Trash BoE;
-Legs;;Giantstalker's Leggings;Molten Core;Magmadar;
-Feet;;Giantstalker's Boots;Molten Core;Gehennas;
-Finger;;Quick Strike Ring;Molten Core;;
-Finger;;Band of Accuria;Molten Core;Ragnaros;
-Trinket;;Blackhand's Breadth;UBRS;Quest;
-Trinket;;Royal Seal of Eldre'Thalas;AH;DM Quest;
-Weapon;;Brutality Blade;Molten Core;Garr;
-Weapon;;Core Hound Tooth;Molten Core;Majordomo;
-Ranged;;Rhok'delar;Molten Core;Majordomo;
+Slot;Spec;Item Name;Source;Comment
+Head;;Giantstalker's Helmet;Molten Core - Garr;
+Neck;;Onyxia Tooth Pendant;Onxyia;
+Shoulder;;Giantstalker's Epaulets;Molten Core - Sulfuron Harbinger;
+Back;;Cloak of the Shrouded Mists;Molten Core - Ragnaros;
+Chest;;Giantstalker's Breastplate;Molten Core - Golemagg;
+Wrist;;Giantstalker's Bracers;Molten Core;
+Hands;;Giantstalker's Gloves;Molten Core - Shazzrah;
+Waist;;Giantstalker's Belt;Molten Core;
+Legs;;Giantstalker's Leggings;Molten Core - Magmadar;
+Feet;;Giantstalker's Boots;Molten Core - Gehennas;
+Finger;;Quick Strike Ring;Molten Core;
+Finger;;Band of Accuria;Molten Core - Ragnaros;
+Trinket;;Blackhand's Breadth;UBRS - Quest;
+Trinket;;Royal Seal of Eldre'Thalas;DM Quest from AH;
+Weapon;;Brutality Blade;Molten Core - Garr;
+Weapon;;Core Hound Tooth;Molten Core - Majordomo;
+Ranged;;Rhok'delar;Molten Core - Majordomo;

@@ -1,19 +1,19 @@
-Slot;Spec;Item Name;Location;Source;Comment
-Head;;Lionheart Helm;BoE;Blacksmithing;
-Neck;;Onyxia Tooth Pendant;Onyxia's Lair;Onxyia;
-Shoulder;;TODO;TODO;TODO;
-Back;;TODO;TODO;TODO;
-Chest;;TODO;TODO;TODO;
-Wrist;;Wristguards of Stability;Molten Core;;
-Hands;Non-Human;Edgemaster's Handguards;BoE;World;TODO
-Hands;Human;Flameguard Gauntlets;Molten Core;;
-Waist;;Onslaught Girdle;Molten Core;Ragnaros;
-Legs;;Cloudkeeper Legplates;BoE;World;
-Legs;;TODO;TODO;TODO;What's a more realistic BiS?
-Feet;;TODO;TODO;TODO;TODO
-Finger;;Quick Strike Ring;Molten Core;;
-Finger;;Painweaver Band;UBRS;General Drakkisath;TODO
-Trinket;;Blackhand's Breadth;UBRS;Quest;TODO
-Trinket;;Hand of Justice;BRD;General Angerforge;TODO
-Weapon;;Sulfuras;Molten Core;Ragnaros;Main-Hand
-Libram;;-;;;Coming phase 5
+Slot;Spec;Item Name;Source;Comment
+Head;;Lionheart Helm;Blacksmithing - BoE;
+Neck;;Onyxia Tooth Pendant;Onxyia;
+Shoulder;;TODO;TODO;
+Back;;TODO;TODO;
+Chest;;TODO;TODO;
+Wrist;;Wristguards of Stability;Molten Core;
+Hands;Non-Human;Edgemaster's Handguards;World - BoE;TODO
+Hands;Human;Flameguard Gauntlets;Molten Core;
+Waist;;Onslaught Girdle;Molten Core - Ragnaros;
+Legs;;Cloudkeeper Legplates;World - BoE;
+Legs;;TODO;TODO;What's a more realistic BiS?
+Feet;;TODO;TODO;TODO
+Finger;;Quick Strike Ring;Molten Core;
+Finger;;Painweaver Band;UBRS - General Drakkisath;TODO
+Trinket;;Blackhand's Breadth;UBRS - Quest;TODO
+Trinket;;Hand of Justice;BRD - General Angerforge;TODO
+Weapon;;Sulfuras;Molten Core - Ragnaros;Main-Hand
+Libram;;Coming phase 5;;

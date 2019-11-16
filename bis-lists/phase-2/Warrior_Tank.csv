@@ -1,18 +1,18 @@
-Slot;Spec;Item Name;Location;Source;Comment
-Head;;Helm of Might;Molten Core;Garr;
-Neck;;Onyxia Tooth Pendant;Onyxia's Lair;Onyxia;
-Shoulder;;Pauldrons of Might;Molten Core;Sulfuron Harbinger;
-Back;;Cloak of the Shrouded Mists;Molten Core;Ragnaros;
-Chest;;Breastplate of Might;Molten Core;Golemagg;
-Wrist;;Bracers of Might;Molten Core;;If you're missing hit rating Can Battleborn Armbracer be usefull
-Hands;;Gauntlets of Might;Molten Core;Lucifron;
-Waist;;Onslaught Girdle;Molten Core;Ragnaros;
-Legs;;Legplates of Wrath;Molten Core;Ragnaros;
-Feet;;Sabatons of Might;Molten Core;Gehennas;Bloodmail can replace it if you're missing Hit rating
-Finger;;Band of Accuria;Molten Core;Ragnaros;
-Finger;;Blackstone Ring;Maraudon;Princess;
-Trinket;;Hand of Justice;BRD;General Angerforge;
-Trinket;;Force of Will;BRD;Emperor;Replace it with Mark of the chosen or Blackhands Breadth
-Weapon;;Quel'Serrar;Quest;The Forging of Quel'Serrar;
-Shield;;Drillborer Disk;Molten Core;Garr;Draconian Deflactor is great for tanking fire damage
-Ranged;;Striker's Mark;Molten Core;Magmadar;
+Slot;Spec;Item Name;Source;Comment
+Head;;Helm of Might;Molten Core - Garr;
+Neck;;Onyxia Tooth Pendant;Onyxia;
+Shoulder;;Pauldrons of Might;Molten Core - Sulfuron Harbinger;
+Back;;Cloak of the Shrouded Mists;Molten Core - Ragnaros;
+Chest;;Breastplate of Might;Molten Core - Golemagg;
+Wrist;;Bracers of Might;Molten Core;If you're missing hit rating Can Battleborn Armbracer be usefull
+Hands;;Gauntlets of Might;Molten Core - Lucifron;
+Waist;;Onslaught Girdle;Molten Core - Ragnaros;
+Legs;;Legplates of Wrath;Molten Core - Ragnaros;
+Feet;;Sabatons of Might;Molten Core - Gehennas;Bloodmail can replace it if you're missing Hit rating
+Finger;;Band of Accuria;Molten Core - Ragnaros;
+Finger;;Blackstone Ring;Maraudon - Princess;
+Trinket;;Hand of Justice;BRD - General Angerforge;
+Trinket;;Force of Will;BRD - Emperor;Replace it with Mark of the chosen or Blackhands Breadth
+Weapon;;Quel'Serrar;Quest - [The Forging of Quel'Serrar];
+Shield;;Drillborer Disk;Molten Core - Garr;Draconian Deflactor is great for tanking fire damage
+Ranged;;Striker's Mark;Molten Core - Magmadar;

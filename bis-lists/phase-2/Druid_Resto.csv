@@ -1,20 +1,20 @@
-Slot;Spec;Item Name;Location;Source;Comment
-Head;;Stormrage Cover;Onyxia's Lair;Onxyia;
-Neck;;Choker of the Fire Lord;Molten Core;Ragnaros;
-Shoulder;;Wild Growth Spaulders;Molten Core;Majordomo;
-Back;;Hide of the Wild;BoE;Crafted;
-Back;;Sapphiron Drape;Onyxia's Lair;Onxyia;
-Chest;;Robes of the Exalted;Stratholme UD;Baron Rivendare;
-Wrist;;Flarecore Wraps;BoE;Crafted;
-Hands;;Hands of the Exalted Herald;BRD;;
-Waist;;Cenarion Belt;Molten Core;BoE Trash;
-Legs;;Stormrage Legguards;Molten Core;Ragnaros;
-Feet;;Cenarion Boots;Molten Core;Lucifron;
-Finger;;Cauterizing Band;Molten Core;Majordomo;
-Finger;;Mark of the Dragon Lord;LBRS;Overlord Wyrmthalak;
-Trinket;;Shard of the Scale;Onyxia's Lair;Onxyia;
-Trinket;;Royal Seal of Eldre'Thalas;AH;DM Quest;
-Weapon;;Aurastone Hammer;Molten Core;Garr;Main-Hand
-Weapon;;Brightly Glowing Stone;DM N;King Gordok;Off-Hand
-Weapon;;Staff of Dominance;Molten Core;Golemagg;Two-Handed
-Idol;;-;;;Coming in phase 5
+Slot;Spec;Item Name;Source;Comment
+Head;;Stormrage Cover;Onxyia;
+Neck;;Choker of the Fire Lord;Molten Core - Ragnaros;
+Shoulder;;Wild Growth Spaulders;Molten Core - Majordomo;
+Back;;Hide of the Wild;Leatherworking - BoE;
+Back;;Sapphiron Drape;Onxyia;
+Chest;;Robes of the Exalted;Stratholme UD - Baron Rivendare;
+Wrist;;Flarecore Wraps;Tailoring - BoE;
+Hands;;Hands of the Exalted Herald;BRD;
+Waist;;Cenarion Belt;Molten Core;
+Legs;;Stormrage Legguards;Molten Core - Ragnaros;
+Feet;;Cenarion Boots;Molten Core - Lucifron;
+Finger;;Cauterizing Band;Molten Core - Majordomo;
+Finger;;Mark of the Dragon Lord;LBRS - Overlord Wyrmthalak;
+Trinket;;Shard of the Scale;Onxyia;
+Trinket;;Royal Seal of Eldre'Thalas;DM Quest from AH;
+Weapon;;Aurastone Hammer;Molten Core - Garr;Main-Hand
+Weapon;;Brightly Glowing Stone;DM:N - King Gordok;Off-Hand
+Weapon;;Staff of Dominance;Molten Core - Golemagg;Two-Handed
+Idol;;Coming in phase 5;;

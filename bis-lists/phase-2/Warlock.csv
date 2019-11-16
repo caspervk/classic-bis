@@ -1,20 +1,20 @@
-Slot;Spec;Item Name;Location;Source;Comment
-Head;;Nemesis Skullcap;Onyxia's Lair;Onxyia;
-Neck;;Choker of the Fire Lord;Molten Core;Ragnaros;
-Shoulder;;Felcloth Shoulders;BoE;Tailoring;
-Shoulder;;x of Shadow Wrath;BoE;World;
-Back;;x of Shadow Wrath;BoE;World;
-Back;;Sapphiron Drape;Onyxia's Lair;Onxyia;
-Chest;;Robe of Volatile Power;Molten Core;;
-Wrist;;Sublime Wristguards;DM:N;;
-Hands;;Felcloth Gloves;BoE;Tailoring;
-Waist;;Mana Igniting Cord;Molten Core;;
-Legs;;Nemesis Leggings;Molten Core;Ragnaros;
-Feet;;Maleki's Footwraps;Stratholme;Maleki the Pallid;
-Finger;;Ring of Spell Power;Molten Core;;
-Finger;;Ring of Spell Power;Molten Core;;
-Trinket;;Talisman of Ephemeral Power;Molten Core;;
-Trinket;;Eye of the Beast;LBRS;Quest;
-Weapon;;Azuresong Mageblade;Molten Core;Golemagg;
-Weapon;;Drakestone of Shadow Wrath;Sunken Temple;;Unrealistic: random enchant with 3.3% chance
-Ranged;;Skul's Ghastly Touch;Stratholme;Skul;
+Slot;Spec;Item Name;Source;Comment
+Head;;Nemesis Skullcap;Onxyia;
+Neck;;Choker of the Fire Lord;Molten Core - Ragnaros;
+Shoulder;;Felcloth Shoulders;Tailoring - BoE;
+Shoulder;;x of Shadow Wrath;World - BoE;
+Back;;x of Shadow Wrath;World - BoE;
+Back;;Sapphiron Drape;Onxyia;
+Chest;;Robe of Volatile Power;Molten Core;
+Wrist;;Sublime Wristguards;DM:N;
+Hands;;Felcloth Gloves;Tailoring - BoE;
+Waist;;Mana Igniting Cord;Molten Core;
+Legs;;Nemesis Leggings;Molten Core - Ragnaros;
+Feet;;Maleki's Footwraps;Stratholme - Maleki the Pallid;
+Finger;;Ring of Spell Power;Molten Core;
+Finger;;Ring of Spell Power;Molten Core;
+Trinket;;Talisman of Ephemeral Power;Molten Core;
+Trinket;;Eye of the Beast;LBRS - Quest;
+Weapon;;Azuresong Mageblade;Molten Core - Golemagg;
+Weapon;;Drakestone of Shadow Wrath;Sunken Temple;Unrealistic: random enchant with 3.3% chance
+Ranged;;Skul's Ghastly Touch;Stratholme - Skul;

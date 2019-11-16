@@ -1,21 +1,21 @@
-Slot;Spec;Item Name;Location;Source;Comment
-Head;;Bloodfang Hood;Onyxia's Lair;Onxyia;
-Neck;;Onyxia Tooth Pendant;Onyxia's Lair;Onxyia;
-Shoulder;;Nightslayer Shoulder Pads;Molten Core;Sulfuron Harbinger;
-Back;;Cape of the Black Baron;Stratholme UD;Baron Rivendare;
-Chest;;Nightslayer Chestpiece;Molten Core;Golemagg;
-Wrist;;Bracers of the Eclipse;DM:W;Prince Tortheldrinin;
-Hands;Sword;Nightslayer Gloves;Molten Core;Gehennas;
-Hands;Dagger;Aged Core Leather Gloves;Molten Core;;
-Waist;;Nightslayer Belt;Molten Core;;
-Legs;;Bloodfang Pants;Molten Core;Ragnaros;
-Feet;;Nightslayer Boots;Molten Core;Shazzrah;
-Finger;;Band of Accuria;Molten Core;Ragnaros;
-Finger;;Tarnished Elven Ring;DM:N;Tribute;
-Trinket;;Hand of Justice;BRD;General Angerforge;
-Trinket;;Blackhand's Breadth;UBRS;Quest;
-Weapon;Sword;Vis'kag the Bloodletter;Onyxia's Lair;Onxyia;Main-Hand
-Weapon;Sword;Brutality Blade;Molten Core;Garr;Off-Hand
-Weapon;Dagger;Perdition's Blade;Molten Core;Ragnaros;
-Weapon;Dagger;Core Hound Tooth;Molten Core;Majordomo;
-Ranged;;Striker's Mark;Molten Core;Magmadar;
+Slot;Spec;Item Name;Source;Comment
+Head;;Bloodfang Hood;Onyxia;
+Neck;;Onyxia Tooth Pendant;Onyxia;
+Shoulder;;Nightslayer Shoulder Pads;Molten Core - Sulfuron Harbinger;
+Back;;Cape of the Black Baron;Stratholme UD - Baron Rivendare;
+Chest;;Nightslayer Chestpiece;Molten Core - Golemagg;
+Wrist;;Bracers of the Eclipse;DM:W - Prince Tortheldrinin;
+Hands;Sword;Nightslayer Gloves;Molten Core - Gehennas;
+Hands;Dagger;Aged Core Leather Gloves;Molten Core;
+Waist;;Nightslayer Belt;Molten Core;
+Legs;;Bloodfang Pants;Molten Core - Ragnaros;
+Feet;;Nightslayer Boots;Molten Core - Shazzrah;
+Finger;;Band of Accuria;Molten Core - Ragnaros;
+Finger;;Tarnished Elven Ring;DM:N - Tribute;
+Trinket;;Hand of Justice;BRD - General Angerforge;
+Trinket;;Blackhand's Breadth;UBRS - Quest;
+Weapon;Sword;Vis'kag the Bloodletter;Onyxia;Main-Hand
+Weapon;Sword;Brutality Blade;Molten Core - Garr;Off-Hand
+Weapon;Dagger;Perdition's Blade;Molten Core - Ragnaros;
+Weapon;Dagger;Core Hound Tooth;Molten Core - Majordomo;
+Ranged;;Striker's Mark;Molten Core - Magmadar;

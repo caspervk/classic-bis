@@ -35,7 +35,7 @@ def render_bis_list(items):
                 "Slot": item["Slot"] if i == 0 else "",  # only show slot name for the first item in slot
                 "Spec": item["Spec"],
                 "Item Name": wowhead_link(item["Item Name"]),
-                "Source": " - ".join(filter(None, (item["Source"], item["Location"]))),
+                "Source": item["Source"],
                 "Comment": item["Comment"],
             })
     return tabulate(table, headers="keys", tablefmt="github")
@@ -49,8 +49,11 @@ def render_master_list(bis_lists, item_priorities):
     for item_name, items in all_items.items():
         table.append({
             "Item Name": wowhead_link(item_name),
-            "Source": " - ".join(filter(None, (items[0]["Location"], items[0]["Source"]))),
-            "Classes": ", ".join(sorted({" ".join(filter(None, (i["Spec"], i["class"]))) for i in items})),
+            "Source": items[0]["Source"],
+            "Classes": ", ".join(sorted({
+                " ".join(filter(None, (i["Spec"], i["class"]))) + ("*" if "preference" in i["Comment"].lower() else "")
+                for i in items
+            })),
             "1st Priority": item_priorities.get(item_name)
             #"Comment": ""  # insert table column for entering manual comment
         })
@@ -70,6 +73,9 @@ def main():
         item_priorities = {}
     print("# Master List")
     print(render_master_list(bis_lists, item_priorities))
+    print("*The best-in-slot status of the item is preference based, and it should therefore not be forced to players "
+          "who are pursuing a different build.")
+    print()
     print("---")
     for class_name, bis_items in bis_lists.items():
         print()
