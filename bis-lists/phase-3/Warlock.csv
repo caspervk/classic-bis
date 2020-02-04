@@ -1,18 +1,19 @@
 Slot;Spec;Item Name;Source;Comment
-Head;;Mish'undare, Circlet of the Mind Flayer;Nefarian - BWL;
+Head;;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
 Neck;;Choker of the Fire Lord;Molten Core - Ragnaros;
-Shoulder;;Mantle of the Blackwing Cabal;Razorgore The Untamed - BWL;
-Back;;Cloak of the Brood Lord;Nefarian - BWL;
-Chest;;Nemesis Robes;Nefarian - BWL;
-Wrist;;Bracers of Arcane Accuracy;Broodlord Lashlayer - BWL;
-Hands;;Ebony Flame Gloves;Ebonroc - BWL;
-Waist;;Nemesis Belt;Vaelastrasz - BWL;(preference)
+Shoulder;;Mantle of the Blackwing Cabal;BWL - Razorgore The Untamed;
+Back;;Cloak of the Brood Lord;BWL - Nefarian;
+Chest;;Nemesis Robes;BWL - Nefarian;(preference)
+Chest;;Robe of Volatile Power;Molten Core;(preference)
+Wrist;;Bracers of Arcane Accuracy;BWL - Broodlord Lashlayer;
+Hands;;Ebony Flame Gloves;BWL - Ebonroc;
+Waist;;Nemesis Belt;BWL - Vaelastrasz the Corrupt;(preference)
 Waist;;Mana Igniting Cord;MC;(preference)
 Legs;;Nemesis Leggings;Molten Core - Ragnaros;
-Feet;;Nemesis Boots;Broodlord Lashlayer - BWL;
-Finger;;Band of Dark Dominion;BWL Trash;
-Finger;;Band of Forced Concentration;Ebonroc - BWL;
+Feet;;Nemesis Boots;BWL - Broodlord Lashlayer;
+Finger;;Band of Dark Dominion;BWL - Trash;
+Finger;;Band of Forced Concentration;BWL - Ebonroc;
 Trinket;;Talisman of Ephemeral Power;Molten Core;
-Trinket;;Neltharion's Tear;Nefarian - BWL;
-Weapon;;Staff of the Shadow Flame;Nefarian - BWL;
+Trinket;;Neltharion's Tear;BWL - Nefarian;
+Weapon;;Staff of the Shadow Flame;BWL - Nefarian;Two-Hand
 Ranged;;Skul's Ghastly Touch;Stratholme - Skul;
