@@ -1,7 +1,7 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
 Head;;12640;Lionheart Helm;Blacksmithing - BoE;
 Head;;19372;Helm of Endless Rage;BWL - Vaelastrasz the Corrupt;(preference) If you can't afford Lionheart
-Neck;;18404;Onyxia Tooth Pendant;Onxyia;
+Neck;;18423;Onyxia Tooth Pendant;Onxyia;Onyxia Tooth Pendant
 Shoulder;PvP;23315;Lieutenant Commander's Plate Shoulders;PvP - Rank 10;
 Shoulder;Non-PvP;19394;Drake Talon Pauldrons;BWL;
 Back;;19436;Cloak of Draconic Might;BWL - Trash;
@@ -9,8 +9,8 @@ Chest;;11726;Savage Gladiator Chain;BRD - Gorosh the Dervish;
 Chest;;19405;Malfurion's Blessed Bulwark;BWL - Ebonroc;(preference) If you're too lazy to farm SGC
 Wrist;PvP;19578;Berserker Bracers;WSG - Exalted;
 Wrist;Non-PvP;19146;Wristguards of Stability;Molten Core;
-Hands;Human;19143;Flameguard Gauntlets;Molten Core;
-Hands;Non-Human;14551;Edgemaster's Handguards;World - BoE;
+Hands;;19143;Flameguard Gauntlets;Molten Core;(preference) Non-Humans should get Edgemaster's instead
+Hands;;14551;Edgemaster's Handguards;World - BoE;(preference)
 Waist;;19137;Onslaught Girdle;Molten Core - Ragnaros;
 Legs;PvP;23301;Knight-Captain's Plate Leggings;PvP - Rank 8;
 Legs;Non-PvP;19402;Legguards of the Fallen Crusader;BWL - Firemaw;
@@ -24,7 +24,6 @@ Trinket;;13965;Blackhand's Breadth;UBRS - Quest;(preference)
 Trinket;;11815;Hand of Justice;BRD - General Angerforge;(preference)
 Trinket;;20130;Diamond Flask;Quest - [Voodoo Feathers];(preference)
 Weapon;Human;19352;Chromatically Tempered Sword;BWL - Chromaggus;(preference)
-Weapon;Human;17075;Vis'kag the Bloodletter;Onxyia;(preference)
 Weapon;Human;18832;Brutality Blade;Molten Core - Garr;(preference)
 Weapon;Human;19351;Maladath, Runed Blade of the Black Flight;BWL - Broodlord Lashlayer;(preference)
 Weapon;Non-Human;19363;Crul'shorukh, Edge of Chaos;BWL - Nefarian;
