@@ -12,4 +12,4 @@ def render(bis_lists: BiSLists, item_priorities: PriorityList):
             spec, klass = item["class"].split()  # 'Holy Priest' -> 'Holy', 'Priest'
         except ValueError:
             spec, klass = "", item["class"]
-        print(f'MediBiS:BISitem("{item["Item ID"]}", "{klass}", "{item["Spec"]} {spec}", "{item["Comment"]}")')
+        print(f'MediBiS:BISitem("{item["Item ID"]}", "{klass}", "{" ".join((item["Spec"], spec))}", "{item["Comment"]}")')
