@@ -25,8 +25,13 @@ local function buildExtraTip(tooltip, entries)
 	LibExtraTip:AddLine(tooltip, " ", r, g, b, true)
 	LibExtraTip:AddLine(tooltip, "# Mediocre BiS:", r, g, b, true)
 	for k, entry in pairs(entries) do
-		local color = RAID_CLASS_COLORS[entry.class:upper()] or {r=r, g=0, b=0}
-		LibExtraTip:AddDoubleLine(tooltip, entry.spec .. " " .. entry.class, entry.comment, color.r, color.g, color.b, color.r, color.g, color.b, true)
+		local color = RAID_CLASS_COLORS[entry.class:upper()] or {r=r, g=0, b=0}  -- default to red text for the priority
+		LibExtraTip:AddDoubleLine(
+		    tooltip,
+		    entry.spec .. (entry.spec == "" and "" or " ") .. entry.class,
+		    entry.comment,
+		    color.r, color.g, color.b, color.r, color.g, color.b, true
+		)
 	end
 	LibExtraTip:AddLine(tooltip, " ", r, g, b, true)
 end
