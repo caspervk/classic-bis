@@ -1,22 +1,22 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
-Head;;Wolfshead Helm;Leatherworking - BoE;
-Neck;;Prestor's Talisman of Connivery;BWL - Nefarian;
-Shoulder;;Truestrike Shoulders;UBRS - Pyroguard Emberseer;
-Back;;Cloak of the Draconic Might;BWL - Trash;
-Chest;;Malfurion's Blessed Bulwark;BWL - Ebonroc;
-Wrist;;Forest Stalker's Bracers;WSG - Exalted;
-Wrist;;Wristguards of Stability;Molten Core;(preference) If you don't want to farm WSG
-Hands;;Devilsaur Gauntlets;Leatherworking - BoE;
-Waist;;Cloudrunner Girdle;BRD - Quartermaster Zigris;
-Legs;;Devilsaur Leggings;Leatherworking - BoE;
-Feet;;Boots of the Shadow Flame;BWL - Nefarian;
-Finger;;Band of Accuria;Molten Core - Ragnaros;(preference)
-Finger;;Circle of Applied Force;BWL - Flamegor;(preference)
-Finger;;Quick Strike Ring;Molten Core;(preference)
-Finger;;Don Julio's Band;AV - Exalted;(preference)
-Trinket;;Drake Fang Talisman;BWL - Ebonroc;
-Trinket;;Counterattack Lodestone;DM:N - Tribute;
-Trinket;;Blackhand's Breadth;UBRS - Quest;
-Weapon;;Manual Crowd Pummeler;Gnomeregan - Crowd Pummeler 9-60;
-Weapon;;Draconic Maul;BWL - Trash;
-Idol;;Coming in phase 5;;
+Head;;8345;Wolfshead Helm;Leatherworking - BoE;
+Neck;;19377;Prestor's Talisman of Connivery;BWL - Nefarian;
+Shoulder;;12927;Truestrike Shoulders;UBRS - Pyroguard Emberseer;
+Back;;19436;Cloak of the Draconic Might;BWL - Trash;
+Chest;;19405;Malfurion's Blessed Bulwark;BWL - Ebonroc;
+Wrist;;19587;Forest Stalker's Bracers;WSG - Exalted;
+Wrist;;19146;Wristguards of Stability;Molten Core;(preference) If you don't want to farm WSG
+Hands;;15063;Devilsaur Gauntlets;Leatherworking - BoE;
+Waist;;13252;Cloudrunner Girdle;BRD - Quartermaster Zigris;
+Legs;;15062;Devilsaur Leggings;Leatherworking - BoE;
+Feet;;19381;Boots of the Shadow Flame;BWL - Nefarian;
+Finger;;17063;Band of Accuria;Molten Core - Ragnaros;(preference)
+Finger;;19432;Circle of Applied Force;BWL - Flamegor;(preference)
+Finger;;18821;Quick Strike Ring;Molten Core;(preference)
+Finger;;19325;Don Julio's Band;AV - Exalted;(preference)
+Trinket;;19406;Drake Fang Talisman;BWL - Ebonroc;
+Trinket;;18537;Counterattack Lodestone;DM:N - Tribute;
+Trinket;;13965;Blackhand's Breadth;UBRS - Quest;
+Weapon;;9449;Manual Crowd Pummeler;Gnomeregan - Crowd Pummeler 9-60;
+Weapon;;19358;Draconic Maul;BWL - Trash;
+Idol;;;Coming in phase 5;;

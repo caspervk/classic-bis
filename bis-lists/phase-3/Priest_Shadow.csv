@@ -1,19 +1,19 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
-Head;;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
-Neck;;Choker of the Fire Lord;Molten Core - Ragnaros;
-Shoulder;;Mantle of the Blackwing Cabal;BWL - Razorgore the Untamed;
-Back;;Cloak of the Brood Lord;BWL - Nefarian;
-Chest;;Robe of Winter Night;Tailoring - BoE;
-Wrist;;Bracers of Arcane Accuracy;BWL - Broodlord Lashlayer;
-Hands;;Ebony Flame Gloves;BWL - Ebonroc;
-Waist;;Firemaw's Clutch;BWL - Firemaw;
-Legs;;Skyshroud Leggings;LBRS - Highlord Omokk;
-Feet;;Maleki's Footwraps;Stratholme UD - Maleki the Pallid;
-Finger;;Band of Forced Concentration;BWL - Ebonroc;
-Finger;;Band of Dark Dominion;BWL - Trash;
-Trinket;;Neltharion's Tear;BWL - Nefarian;
-Trinket;;Talisman of Ephemeral Power;Molten Core;
-Weapon;;Lok'amir il Romathis;BWL - Nefarian;
-Weapon;;Master Dragonslayer's Orb;BWL - Nefarian;From Head of Nefarian
-Ranged;;Skul's Ghastly Touch;Stratholme Live - Skul;
-Ranged;;Uncommon Wand + Shadow Dmg;World Drop;
+Head;;19375;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
+Neck;;18814;Choker of the Fire Lord;Molten Core - Ragnaros;
+Shoulder;;19370;Mantle of the Blackwing Cabal;BWL - Razorgore the Untamed;
+Back;;19378;Cloak of the Brood Lord;BWL - Nefarian;
+Chest;;14136;Robe of Winter Night;Tailoring - BoE;
+Wrist;;19374;Bracers of Arcane Accuracy;BWL - Broodlord Lashlayer;
+Hands;;19407;Ebony Flame Gloves;BWL - Ebonroc;
+Waist;;19400;Firemaw's Clutch;BWL - Firemaw;
+Legs;;13170;Skyshroud Leggings;LBRS - Highlord Omokk;
+Feet;;18735;Maleki's Footwraps;Stratholme UD - Maleki the Pallid;
+Finger;;19403;Band of Forced Concentration;BWL - Ebonroc;
+Finger;;19434;Band of Dark Dominion;BWL - Trash;
+Trinket;;19379;Neltharion's Tear;BWL - Nefarian;
+Trinket;;18820;Talisman of Ephemeral Power;Molten Core;
+Weapon;;19360;Lok'amir il Romathis;BWL - Nefarian;
+Weapon;;19003;Master Dragonslayer's Orb;BWL - Nefarian;From Head of Nefarian
+Ranged;;13396;Skul's Ghastly Touch;Stratholme Live - Skul;
+Ranged;;;Uncommon Wand + Shadow Dmg;World Drop;

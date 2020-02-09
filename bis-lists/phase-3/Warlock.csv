@@ -1,19 +1,19 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
-Head;;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
-Neck;;Choker of the Fire Lord;Molten Core - Ragnaros;
-Shoulder;;Mantle of the Blackwing Cabal;BWL - Razorgore The Untamed;
-Back;;Cloak of the Brood Lord;BWL - Nefarian;
-Chest;;Nemesis Robes;BWL - Nefarian;(preference)
-Chest;;Robe of Volatile Power;Molten Core;(preference)
-Wrist;;Bracers of Arcane Accuracy;BWL - Broodlord Lashlayer;
-Hands;;Ebony Flame Gloves;BWL - Ebonroc;
-Waist;;Nemesis Belt;BWL - Vaelastrasz the Corrupt;(preference)
-Waist;;Mana Igniting Cord;MC;(preference)
-Legs;;Nemesis Leggings;Molten Core - Ragnaros;
-Feet;;Nemesis Boots;BWL - Broodlord Lashlayer;
-Finger;;Band of Dark Dominion;BWL - Trash;
-Finger;;Band of Forced Concentration;BWL - Ebonroc;
-Trinket;;Talisman of Ephemeral Power;Molten Core;
-Trinket;;Neltharion's Tear;BWL - Nefarian;
-Weapon;;Staff of the Shadow Flame;BWL - Nefarian;
-Ranged;;Skul's Ghastly Touch;Stratholme - Skul;
+Head;;19375;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
+Neck;;18814;Choker of the Fire Lord;Molten Core - Ragnaros;
+Shoulder;;19370;Mantle of the Blackwing Cabal;BWL - Razorgore The Untamed;
+Back;;19378;Cloak of the Brood Lord;BWL - Nefarian;
+Chest;;16931;Nemesis Robes;BWL - Nefarian;(preference)
+Chest;;19145;Robe of Volatile Power;Molten Core;(preference)
+Wrist;;19374;Bracers of Arcane Accuracy;BWL - Broodlord Lashlayer;
+Hands;;19407;Ebony Flame Gloves;BWL - Ebonroc;
+Waist;;16933;Nemesis Belt;BWL - Vaelastrasz the Corrupt;(preference)
+Waist;;19136;Mana Igniting Cord;MC;(preference)
+Legs;;16930;Nemesis Leggings;Molten Core - Ragnaros;
+Feet;;16927;Nemesis Boots;BWL - Broodlord Lashlayer;
+Finger;;19434;Band of Dark Dominion;BWL - Trash;
+Finger;;19403;Band of Forced Concentration;BWL - Ebonroc;
+Trinket;;18820;Talisman of Ephemeral Power;Molten Core;
+Trinket;;19379;Neltharion's Tear;BWL - Nefarian;
+Weapon;;19356;Staff of the Shadow Flame;BWL - Nefarian;
+Ranged;;13396;Skul's Ghastly Touch;Stratholme - Skul;

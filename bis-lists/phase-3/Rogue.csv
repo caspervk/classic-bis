@@ -1,23 +1,23 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
-Head;;Bloodfang Hood;Onyxia;
-Neck;;Prestor's Talisman of Connivery;BWL - Nefarian;
-Shoulder;Dagger;Nightslayer Shoulder Pads;Molten Core - Sulfuron Harbinger;
-Shoulder;Sword;Bloodfang Spaulders;BWL - Chromaggus;
-Back;;Cloak of Firemaw;BWL - Firemaw;
-Chest;;Bloodfang Chestpiece;BWL - Nefarian;
-Wrist;;Bloodfang Bracers;BWL - Razorgore the Untamed;
-Hands;Dagger;Aged Core Leather Gloves;Molten Core;
-Hands;Sword;Bloodfang Gloves;BWL;
-Waist;;Bloodfang Belt;BWL - Vaelastrasz the Corrupt;
-Legs;;Bloodfang Pants;Molten Core - Ragnaros;
-Feet;Dagger;Boots of the Shadow Flame;BWL - Nefarian;
-Feet;Sword;Bloodfang Boots;BWL - Broodlord Lashlayer;
-Finger;;Band of Accuria;Molten Core - Ragnaros;
-Finger;;Master Dragonslayer's Ring;BWL - Nefarian;From Head of Nefarian
-Trinket;;Drake Fang Talisman;BWL - Ebonroc;
-Trinket;;Hand of Justice;BRD - General Angerforge;
-Weapon;Dagger;Perdition's Blade;Molten Core - Ragnaros;
-Weapon;Dagger;Core Hound Tooth;Molten Core - Majordomo;
-Weapon;Sword;Chromatically Tempered Sword;BWL - Chromaggus;
-Weapon;Sword;Maladath, Runed Blade of the Black Flight;BWL - Broodlord Lashlayer;
-Ranged;;Striker's Mark;Molten Core - Magmadar;
+Head;;16908;Bloodfang Hood;Onyxia;
+Neck;;19377;Prestor's Talisman of Connivery;BWL - Nefarian;
+Shoulder;Dagger;16823;Nightslayer Shoulder Pads;Molten Core - Sulfuron Harbinger;
+Shoulder;Sword;16832;Bloodfang Spaulders;BWL - Chromaggus;
+Back;;19398;Cloak of Firemaw;BWL - Firemaw;
+Chest;;16905;Bloodfang Chestpiece;BWL - Nefarian;
+Wrist;;16911;Bloodfang Bracers;BWL - Razorgore the Untamed;
+Hands;Dagger;18823;Aged Core Leather Gloves;Molten Core;
+Hands;Sword;16907;Bloodfang Gloves;BWL;
+Waist;;16910;Bloodfang Belt;BWL - Vaelastrasz the Corrupt;
+Legs;;16909;Bloodfang Pants;Molten Core - Ragnaros;
+Feet;Dagger;19381;Boots of the Shadow Flame;BWL - Nefarian;
+Feet;Sword;16906;Bloodfang Boots;BWL - Broodlord Lashlayer;
+Finger;;17063;Band of Accuria;Molten Core - Ragnaros;
+Finger;;19003;Master Dragonslayer's Ring;BWL - Nefarian;From Head of Nefarian
+Trinket;;19406;Drake Fang Talisman;BWL - Ebonroc;
+Trinket;;11815;Hand of Justice;BRD - General Angerforge;
+Weapon;Dagger;18816;Perdition's Blade;Molten Core - Ragnaros;
+Weapon;Dagger;18805;Core Hound Tooth;Molten Core - Majordomo;
+Weapon;Sword;19352;Chromatically Tempered Sword;BWL - Chromaggus;
+Weapon;Sword;19351;Maladath, Runed Blade of the Black Flight;BWL - Broodlord Lashlayer;
+Ranged;;17069;Striker's Mark;Molten Core - Magmadar;

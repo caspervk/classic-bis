@@ -1,20 +1,20 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
-Head;;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
-Neck;;Choker of the Fire Lord;Molten Core - Ragnaros;
-Shoulder;;Mantle of the Blackwing Cabal;BWL - Razorgore The Untamed;
-Back;;Cloak of the Brood Lord;BWL - Nefarian;
-Chest;;Robe of the Archmage;Tailoring - BoP;
-Chest;;Netherwind Robes;BWL - Nefarian;(preference) If you don't have tailoring
-Wrist;;Bracers of Arcane Accuracy;BWL - Broodlord Lashlayer;
-Hands;;Netherwind Gloves;BWL;
-Waist;;Mana Igniting Cord;Molten Core;
-Legs;;Netherwind Pants;Molten Core - Ragnaros;
-Feet;;Ringo's Blizzard Boots;BWL - Trash;
-Finger;;Ring of Spell Power;Molten Core;
-Finger;;Band of Forced Concentration;BWL - Ebonroc;
-Trinket;;Neltharion's Tear;BWL - Nefarian;
-Trinket;;Talisman of Ephemeral Power;Molten Core;
-Trinket;;Mind Quickening Gem;BWL - Vaelastrasz the Corrupt;
-Weapon;;Staff of the Shadow Flame;BWL - Nefarian;
-Ranged;;Bonecreeper Stylus;Scholomance - Darkmaster Gandling;(preference)
-Ranged;;Dragon's Touch;BWL - Flamegor;(preference)
+Head;;19375;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
+Neck;;18814;Choker of the Fire Lord;Molten Core - Ragnaros;
+Shoulder;;19370;Mantle of the Blackwing Cabal;BWL - Razorgore The Untamed;
+Back;;19378;Cloak of the Brood Lord;BWL - Nefarian;
+Chest;;14152;Robe of the Archmage;Tailoring - BoP;
+Chest;;16916;Netherwind Robes;BWL - Nefarian;(preference) If you don't have tailoring
+Wrist;;19374;Bracers of Arcane Accuracy;BWL - Broodlord Lashlayer;
+Hands;;16913;Netherwind Gloves;BWL;
+Waist;;19136;Mana Igniting Cord;Molten Core;
+Legs;;16915;Netherwind Pants;Molten Core - Ragnaros;
+Feet;;19438;Ringo's Blizzard Boots;BWL - Trash;
+Finger;;19147;Ring of Spell Power;Molten Core;
+Finger;;19403;Band of Forced Concentration;BWL - Ebonroc;
+Trinket;;19379;Neltharion's Tear;BWL - Nefarian;
+Trinket;;18820;Talisman of Ephemeral Power;Molten Core;
+Trinket;;19339;Mind Quickening Gem;BWL - Vaelastrasz the Corrupt;
+Weapon;;19356;Staff of the Shadow Flame;BWL - Nefarian;
+Ranged;;13938;Bonecreeper Stylus;Scholomance - Darkmaster Gandling;(preference)
+Ranged;;19367;Dragon's Touch;BWL - Flamegor;(preference)

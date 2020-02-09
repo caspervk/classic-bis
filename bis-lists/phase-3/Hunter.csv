@@ -1,19 +1,19 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
-Head;;Dragonstalker's Helm;Onxyia;
-Neck;;Prestor's Talisman of Connivery;BWL - Nefarian;
-Shoulder;;Dragonstalker's Spaulders;Molten Core - Sulfuron Harbinger;
-Back;;Cloak of the Shrouded Mists;Molten Core - Ragnaros;
-Chest;;Dragonstalker's Breastplate;BWL - Nefarian;
-Wrist;;Dragonstalker's Bracers;BWL - Razorgore;
-Hands;;Dragonstalker's Gauntlets;BWL - Drakes;
-Waist;;Dragonstalker's Belt;BWL - Vaelastrasz the Corrupt;
-Legs;;Dragonstalker's Legguards;Molten Core - Ragnaros;
-Feet;;Dragonstalker's Greaves;BWL - Broodlord Lashlayer;
-Finger;;Quick Strike Ring;Molten Core;
-Finger;AV-Exalted;Don Julio's Band;AV - Exalted;
-Finger;Non-AV-Exalted;Master Dragonslayer's Ring;BWL - Nefarian;From Head of Nefarian
-Trinket;;Blackhand's Breadth;UBRS - Quest;
-Trinket;;Drake Fang Talisman;BWL - Ebonroc;
-Weapon;;Brutality Blade;Molten Core - Garr;
-Weapon;;Core Hound Tooth;Molten Core - Majordomo;
-Ranged;;Ashjre'Thul, Crossbow of Smiting;BWL - Chromaggus;
+Head;;16939;Dragonstalker's Helm;Onxyia;
+Neck;;19377;Prestor's Talisman of Connivery;BWL - Nefarian;
+Shoulder;;16937;Dragonstalker's Spaulders;Molten Core - Sulfuron Harbinger;
+Back;;17102;Cloak of the Shrouded Mists;Molten Core - Ragnaros;
+Chest;;16942;Dragonstalker's Breastplate;BWL - Nefarian;
+Wrist;;16935;Dragonstalker's Bracers;BWL - Razorgore;
+Hands;;16940;Dragonstalker's Gauntlets;BWL - Drakes;
+Waist;;16936;Dragonstalker's Belt;BWL - Vaelastrasz the Corrupt;
+Legs;;16938;Dragonstalker's Legguards;Molten Core - Ragnaros;
+Feet;;16941;Dragonstalker's Greaves;BWL - Broodlord Lashlayer;
+Finger;;18821;Quick Strike Ring;Molten Core;
+Finger;AV-Exalted;19325;Don Julio's Band;AV - Exalted;
+Finger;Non-AV-Exalted;19003;Master Dragonslayer's Ring;BWL - Nefarian;From Head of Nefarian
+Trinket;;13965;Blackhand's Breadth;UBRS - Quest;
+Trinket;;19406;Drake Fang Talisman;BWL - Ebonroc;
+Weapon;;18832;Brutality Blade;Molten Core - Garr;
+Weapon;;18805;Core Hound Tooth;Molten Core - Majordomo;
+Ranged;;19361;Ashjre'Thul, Crossbow of Smiting;BWL - Chromaggus;
