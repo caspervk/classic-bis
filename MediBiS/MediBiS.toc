@@ -1,0 +1,14 @@
+## Interface: 11302
+
+## Title: Mediocre Best-in-Slot
+## Notes: See https://git.caspervk.net/caspervk/classic-bis.
+## Author: Caspervk
+## Version: 0.0.1
+
+## X-License: GNU General Public License v3 or later (GPLv3+)
+
+
+Libraries\Libraries.xml
+
+MediBiS.lua
+BiSList.lua
