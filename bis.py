@@ -51,7 +51,7 @@ def render_master_list(bis_lists, item_priorities):
             "Item Name": wowhead_link(item_name),
             "Source": items[0]["Source"],
             "Classes": ", ".join(sorted({
-                " ".join(filter(None, (i["Spec"], i["class"]))) + ("*" if "preference" in i["Comment"].lower() else "")
+                " ".join(filter(None, (i["Spec"], i["class"]))) + ("\\*" if "preference" in i["Comment"].lower() else "")
                 for i in items
             })),
             "1st Priority": item_priorities.get(item_name)
