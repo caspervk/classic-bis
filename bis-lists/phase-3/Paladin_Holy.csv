@@ -1,4 +1,4 @@
-Slot;Spec;Item Name;Source;Comment
+Slot;Spec;Item ID;Item Name;Source;Comment
 Head;;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
 Neck;;Choker of the Fire Lord;Molten Core - Ragnaros;
 Shoulder;;Wild Growth Spaulders;Molten Core - Majordomo;
@@ -17,4 +17,4 @@ Trinket;;Scrolls of Blinding Light;BWL - Firemaw;
 Weapon;;Lok'amir il Romathis;BWL - Nefarian;
 Weapon;AV-Exalted;Lei of the Lifegiver;AV - Exalted;
 Weapon;Non-AV-Exalted;Red Dragonscale Protector;BWL - Vaelastrasz the Corrupt;
-Libram;;Comming in phase 5;;
+Libram;;Coming in phase 5;;
