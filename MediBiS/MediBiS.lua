@@ -23,7 +23,7 @@ end
 local function buildExtraTip(tooltip, entries)
 	local r, g, b = .9, .8, .5
 	LibExtraTip:AddLine(tooltip, " ", r, g, b, true)
-	LibExtraTip:AddLine(tooltip, "# Mediocre BiS:", r, g, b, true)
+	LibExtraTip:AddLine(tooltip, "# " .. MediBiS.title .. " (v" .. MediBiS.version .. "):", r, g, b, true)
 	for k, entry in pairs(entries) do
 	    local color = entry.spec == "Priority:" and {r=r, g=0, b=0} or RAID_CLASS_COLORS[entry.class:upper()]  -- use red text for the priority
    		LibExtraTip:AddDoubleLine(
