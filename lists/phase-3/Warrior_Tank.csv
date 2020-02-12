@@ -8,8 +8,9 @@ Chest;;16966;Breastplate of Wrath;BWL - Nefarian;(preference) If you're too lazy
 Wrist;;16959;Bracelets of Wrath;BWL - Razorgore;(preference)
 Wrist;PvP;19578;Berserker Bracers;WSG - Exalted;(preference)
 Wrist;Non-PvP;18812;Wristguards of True Flight;Molten Core - Majordomo;(preference)
-Hands;;16964;Gauntlets of Wrath;BWL;(preference) Non-Humans should get Edgemaster's instead
-Hands;;14551;Edgemaster's Handguards;World - BoE;(preference)
+Hands;Human;16964;Gauntlets of Wrath;BWL;
+Hands;Non-Human;14551;Edgemaster's Handguards;World - BoE;
+Hands;Non-Human;16964;Gauntlets of Wrath;BWL;If you can't afford Edgemaster's
 Waist;;19137;Onslaught Girdle;Molten Core - Ragnaros;
 Legs;;16962;Legplates of Wrath;Molten Core - Ragnaros;
 Feet;;19387;Chromatic Boots;BWL - Chromaggus;
@@ -21,8 +22,9 @@ Trinket;;19431;Styleen's Impeding Scarab;BWL - Flamegor;
 Trinket;;11815;Hand of Justice;BRD - General Angerforge;(preference)
 Trinket;;13965;Blackhand's Breadth;UBRS - Quest;(preference)
 Trinket;;17774;Mark of the Chosen;Maraudon - Quest;(preference)
-Weapon;;19019;Thunderfury, Blessed Blade of the Windseeker;Ride, Thunderfury quest;
-Weapon;;19351;Maladath, Runed Blade of the Black Flight;BWL - Broodlord Lashlayer;(preference)
+Weapon;Lucky;19019;Thunderfury, Blessed Blade of the Windseeker;Ride, Thunderfury quest;
+Weapon;Human;19351;Maladath, Runed Blade of the Black Flight;BWL - Broodlord Lashlayer;(preference)
+Weapon;Non-Human;19363;Crul'shorukh, Edge of Chaos;BWL - Nefarian;(preference)
 Shield;;19349;Elementium Reinforced Bulwark;BWL - Chromaggus;
 Ranged;;17072;Blastershot Launcher;Molten Core - Golemagg;(preference)
 Ranged;;19368;Dragonbreath Hand Cannon;BWL - Ebenroc;(preference)

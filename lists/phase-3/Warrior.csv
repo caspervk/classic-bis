@@ -9,16 +9,17 @@ Chest;;11726;Savage Gladiator Chain;BRD - Gorosh the Dervish;
 Chest;;19405;Malfurion's Blessed Bulwark;BWL - Ebonroc;(preference) If you're too lazy to farm SGC
 Wrist;PvP;19578;Berserker Bracers;WSG - Exalted;
 Wrist;Non-PvP;19146;Wristguards of Stability;Molten Core;
-Hands;;19143;Flameguard Gauntlets;Molten Core;(preference) Non-Humans should get Edgemaster's instead
-Hands;;14551;Edgemaster's Handguards;World - BoE;(preference)
+Hands;Human;19143;Flameguard Gauntlets;Molten Core;
+Hands;Non-Human;14551;Edgemaster's Handguards;World - BoE;
+Hands;Non-Human;16863;Gauntlets of Might;Molten Core - Lucifron;(preference) If you can't afford Edgemaster's
 Waist;;19137;Onslaught Girdle;Molten Core - Ragnaros;
 Legs;PvP;23301;Knight-Captain's Plate Leggings;PvP - Rank 8;
 Legs;Non-PvP;19402;Legguards of the Fallen Crusader;BWL - Firemaw;
 Feet;;19387;Chromatic Boots;BWL - Chromaggus;
 Finger;;18821;Quick Strike Ring;Molten Core;
+Finger;;19003;Master Dragonslayer's Ring;BWL - Nefarian;(preference) Master Dragonslayer's Ring
 Finger;;19325;Don Julio's Band;AV - Exalted;(preference)
 Finger;;19432;Circle of Applied Force;BWL - Flamegor;(preference)
-Finger;;19003;Master Dragonslayer's Ring;BWL - Nefarian;Master Dragonslayer's Ring
 Trinket;;19406;Drake Fang Talisman;BWL - Ebonroc;
 Trinket;;13965;Blackhand's Breadth;UBRS - Quest;(preference)
 Trinket;;11815;Hand of Justice;BRD - General Angerforge;(preference)
