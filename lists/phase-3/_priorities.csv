@@ -1,10 +1,11 @@
 Item ID;Item Name;Priority
-18805;Core Hound Tooth;Rogue > Hunter
 18832;Brutality Blade;Rogue, Warrior > Hunter
-19360;Lok'amir il Romathis;Druid, Paladin > Priest
-19372;Helm of Endless Rage;Tank Warrior, Retri Paladin > Warrior
-19406;Drake Fang Talisman;Feral Druid, Rogue, Warrior > Hunter, Tank Warrior
-19405;Malfurion's Blessed Bulwark;Feral Druid > Warrior, Retri Paladin
-19400;Firemaw's Clutch;Shadow Priest > Resto Druid
+18805;Core Hound Tooth;Rogue > Hunter
+18814;Choker of the Fire Lord;Mage, Shadow Priest, Warlock > Holy Paladin, Resto Druid
 19136;Mana Igniting Cord;Mage, Warlock > Holy Paladin
+19406;Drake Fang Talisman;Feral Druid, Rogue, Warrior > Hunter, Tank Warrior
+19400;Firemaw's Clutch;Shadow Priest > Resto Druid
 16964;Gauntlets of Wrath; Human Tank Warrior > Non-Human Tank Warrior
+19372;Helm of Endless Rage;Tank Warrior > Warrior
+19360;Lok'amir il Romathis;Druid, Paladin > Priest
+19405;Malfurion's Blessed Bulwark;Feral Druid > Warrior, Retri Paladin
