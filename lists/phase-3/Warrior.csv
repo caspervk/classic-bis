@@ -2,19 +2,19 @@ Slot;Spec;Item ID;Item Name;Source;Comment
 Head;;12640;Lionheart Helm;Blacksmithing - BoE;
 Head;;19372;Helm of Endless Rage;BWL - Vaelastrasz the Corrupt;(preference) If you can't afford Lionheart
 Neck;;18423;Onyxia Tooth Pendant;Onxyia;Onyxia Tooth Pendant
-Shoulder;PvP;23315;Lieutenant Commander's Plate Shoulders;PvP - Rank 10;
-Shoulder;Non-PvP;19394;Drake Talon Pauldrons;BWL;
+Shoulder;;23315;Lieutenant Commander's Plate Shoulders;PvP - Rank 10;(preference)
+Shoulder;;19394;Drake Talon Pauldrons;BWL;(preference)
 Back;;19436;Cloak of Draconic Might;BWL - Trash;
 Chest;;11726;Savage Gladiator Chain;BRD - Gorosh the Dervish;
 Chest;;19405;Malfurion's Blessed Bulwark;BWL - Ebonroc;(preference) If you're too lazy to farm SGC
-Wrist;PvP;19578;Berserker Bracers;WSG - Exalted;
-Wrist;Non-PvP;19146;Wristguards of Stability;Molten Core;
+Wrist;;19578;Berserker Bracers;WSG - Exalted;(preference)
+Wrist;;19146;Wristguards of Stability;Molten Core;(preference)
 Hands;Human;19143;Flameguard Gauntlets;Molten Core;
 Hands;Non-Human;14551;Edgemaster's Handguards;World - BoE;
 Hands;Non-Human;16863;Gauntlets of Might;Molten Core - Lucifron;(preference) If you can't afford Edgemaster's
 Waist;;19137;Onslaught Girdle;Molten Core - Ragnaros;
-Legs;PvP;23301;Knight-Captain's Plate Leggings;PvP - Rank 8;
-Legs;Non-PvP;19402;Legguards of the Fallen Crusader;BWL - Firemaw;
+Legs;;23301;Knight-Captain's Plate Leggings;PvP - Rank 8;(preference)
+Legs;;19402;Legguards of the Fallen Crusader;BWL - Firemaw;(preference)
 Feet;;19387;Chromatic Boots;BWL - Chromaggus;
 Finger;;18821;Quick Strike Ring;Molten Core;
 Finger;;19003;Master Dragonslayer's Ring;BWL - Nefarian;(preference) Master Dragonslayer's Ring
