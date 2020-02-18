@@ -6,7 +6,7 @@ MediBiS:BISitem("19406", "Feral Druid, Rogue, Warrior > Hunter, Tank Warrior", "
 MediBiS:BISitem("19400", "Shadow Priest > Resto Druid", "Priority:", "")
 MediBiS:BISitem("16964", " Human Tank Warrior > Non-Human Tank Warrior", "Priority:", "")
 MediBiS:BISitem("19372", "Tank Warrior > Warrior", "Priority:", "")
-MediBiS:BISitem("19360", "Druid, Paladin > Priest", "Priority:", "")
+MediBiS:BISitem("19360", "Druid, Paladin, Shadow Priest > Holy Priest", "Priority:", "")
 MediBiS:BISitem("19405", "Feral Druid > Warrior, Retri Paladin", "Priority:", "")
 MediBiS:BISitem("8345","Druid","Feral","")
 MediBiS:BISitem("19377","Druid","Feral","")
