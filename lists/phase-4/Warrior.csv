@@ -1,7 +1,7 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
 Head;;12640;Lionheart Helm;Blacksmithing - BoE;
 Head;;19372;Helm of Endless Rage;BWL - Vaelastrasz the Corrupt;(preference) If you can't afford Lionheart
-Neck;;18423;Onyxia Tooth Pendant;Onxyia;Onyxia Tooth Pendant
+Neck;;19856;The Eye of Hakkar;Zul'Gurub - Hakkar;
 Shoulder;;23315;Lieutenant Commander's Plate Shoulders;PvP - Rank 10;(preference)
 Shoulder;;19394;Drake Talon Pauldrons;BWL;(preference)
 Back;;19436;Cloak of Draconic Might;BWL - Trash;
@@ -11,7 +11,7 @@ Wrist;;19578;Berserker Bracers;WSG - Exalted;(preference)
 Wrist;;19146;Wristguards of Stability;Molten Core;(preference)
 Hands;Human;19143;Flameguard Gauntlets;Molten Core;
 Hands;Non-Human;14551;Edgemaster's Handguards;World - BoE;
-Hands;Non-Human;16863;Gauntlets of Might;Molten Core - Lucifron;(preference) If you can't afford Edgemaster's
+Hands;Non-Human;22714;Sacrificial Gauntlets;Zul'Gurub;(preference) If you can't afford Edgemaster's
 Waist;;19137;Onslaught Girdle;Molten Core - Ragnaros;
 Legs;;23301;Knight-Captain's Plate Leggings;PvP - Rank 8;(preference)
 Legs;;19402;Legguards of the Fallen Crusader;BWL - Firemaw;(preference)
@@ -30,4 +30,5 @@ Weapon;Human;19351;Maladath, Runed Blade of the Black Flight;BWL - Broodlord Las
 Weapon;Non-Human;19363;Crul'shorukh, Edge of Chaos;BWL - Nefarian;
 Weapon;Non-Human;17068;Deathbringer;Onyxia;(preference)
 Weapon;Non-Human;19362;Doom's Edge;BWL - Trash;(preference)
-Ranged;;17072;Blastershot Launcher;Molten Core - Golemagg;
+Ranged;;17069;Striker's Mark;Molten Core - Magmadar;(preference)
+Ranged;;17072;Blastershot Launcher;Molten Core - Golemagg;(preference)

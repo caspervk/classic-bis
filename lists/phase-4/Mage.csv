@@ -2,18 +2,20 @@ Slot;Spec;Item ID;Item Name;Source;Comment
 Head;;19375;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
 Neck;;18814;Choker of the Fire Lord;Molten Core - Ragnaros;
 Shoulder;;19370;Mantle of the Blackwing Cabal;BWL - Razorgore The Untamed;
-Back;;19378;Cloak of the Brood Lord;BWL - Nefarian;
-Chest;;14152;Robe of the Archmage;Tailoring - BoP;
-Chest;;16916;Netherwind Robes;BWL - Nefarian;(preference) If you don't have tailoring
+Back;;19857;Cloak of Consumption;Zul'Gurub - Hakkar;
+Chest;;19682;Bloodvine Vest;Tailoring - BoE;
+Chest;;16916;Netherwind Robes;BWL - Nefarian;(preference) If you can't afford Bloodvine
 Wrist;;19374;Bracers of Arcane Accuracy;BWL - Broodlord Lashlayer;
 Hands;;16913;Netherwind Gloves;BWL;
 Waist;;19136;Mana Igniting Cord;Molten Core;
-Legs;;16915;Netherwind Pants;Molten Core - Ragnaros;
-Feet;;19438;Ringo's Blizzard Boots;BWL - Trash;
+Legs;;19683;Bloodvine Leggings;Tailoring - BoE;
+Legs;;16915;Netherwind Pants;Molten Core - Ragnaros;(preference) If you can't afford Bloodvine
+Feet;;19684;Bloodvine Boots;Tailoring - BoE;
+Feet;;19438;Ringo's Blizzard Boots;BWL - Trash;(preference) If you can't afford Bloodvine
 Finger;;19147;Ring of Spell Power;Molten Core;
 Finger;;19403;Band of Forced Concentration;BWL - Ebonroc;
 Trinket;;19379;Neltharion's Tear;BWL - Nefarian;
 Trinket;;19339;Mind Quickening Gem;BWL - Vaelastrasz the Corrupt;Cycle with Talisman of Ephemeral Power
 Weapon;;19356;Staff of the Shadow Flame;BWL - Nefarian;
-Ranged;;19108;Wand of Biting Cold;Alterac Valley;(preference)
-Ranged;;13938;Bonecreeper Stylus;Scholomance - Darkmaster Gandling;(preference)
+Ranged;;19108;Wand of Biting Cold;Alterac Valley Win;
+Ranged;;19861;Touch of Chaos;Zul'Gurub - Hakkar;(preference) If you're too lazy to win AV once

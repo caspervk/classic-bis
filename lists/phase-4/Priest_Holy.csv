@@ -1,12 +1,12 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
 Head;;16921;Halo of Transcendence;Onxyia;
-Neck;;19371;Pendant of the Fallen Dragon;BWL - Vaelastrasz the Corrupt;
-Shoulder;;16924;Pauldrons of Transcendence;BWL - Chromaggus;
+Neck;;19885;Jin'do's Evil Eye;Zul'Gurub - Jin'do;
+Shoulder;;19724;Zandalar Confessor's Mantle;Zul'Gurub;
 Back;;19430;Shroud of Pure Thought;BWL - Flamegor;
 Chest;;16923;Robes of Transcendence;BWL - Nefarian;
 Wrist;;16926;Bindings of Transcendence;BWL - Razorgore the Untamed;
 Hands;;16920;Handguards of Transcendence;BWL;
-Waist;;16925;Belt of Transcendence;BWL - Vaelastrasz the Corrupt;
+Waist;;19720;Zandalar Confessor's Bindings;Zul'Gurub;
 Legs;;19385;Empowered Leggings;BWL - Chromaggus;
 Feet;;19437;Boots of Pure Thought;BWL - Trash;
 Finger;;19382;Pure Elementium Band;BWL - Nefarian;
@@ -14,6 +14,7 @@ Finger;;19140;Cauterizing Band;Molten Core - Majordomo;
 Trinket;;19395;Rejuvenating Gem;BWL;
 Trinket;;17064;Shard of the Scale;Onxyia;(preference)
 Trinket;;19288;Darkmoon Card: Blue Dragon;Quest: [Darkmoon Beast Deck];(preference)
+Trinket;;19958;Hazza'rah's Charm of Healing;Zul'Gurub - Edge of Madness;(preference)
 Weapon;AV-Exalted;19360;Lok'amir il Romathis;BWL - Nefarian;
 Weapon;AV-Exalted;19312;Lei of the Lifegiver;AV - Exalted;
 Weapon;Non-AV-Exalted;18646;Benediction;Molten Core - Majordomo;Benediction

@@ -1,26 +1,30 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
-Head;;19372;Helm of Endless Rage;BWL - Vaelastrasz the Corrupt;
+Head;;19372;Helm of Endless Rage;BWL - Vaelastrasz the Corrupt;(preference)
+Head;;16963;Helm of Wrath;Onyxia;(preference)
 Neck;;18423;Onyxia Tooth Pendant;Onxyia;Onyxia Tooth Pendant
 Shoulder;;19394;Drake Talon Pauldrons;BWL;(preference)
 Shoulder;;16961;Pauldrons of Wrath;BWL;(preference)
 Back;;17102;Cloak of Shrouded Mists;Molten Core - Ragnaros;
 Chest;;11726;Savage Gladiator Chain;BRD - Gorosh the Dervish;
-Chest;;16966;Breastplate of Wrath;BWL - Nefarian;(preference) If you're too lazy to farm SGC
+Chest;;16966;Breastplate of Wrath;BWL - Nefarian;(preference)
 Wrist;;16959;Bracelets of Wrath;BWL - Razorgore;(preference)
 Wrist;;19578;Berserker Bracers;WSG - Exalted;(preference)
 Wrist;;18812;Wristguards of True Flight;Molten Core - Majordomo;(preference)
-Hands;Human;16964;Gauntlets of Wrath;BWL;
+Hands;;16964;Gauntlets of Wrath;BWL;(preference)
+Hands;;16863;Gauntlets of Might;Molten Core - Lucifron;(preference)
 Hands;Non-Human;14551;Edgemaster's Handguards;World - BoE;
-Hands;Non-Human;16863;Gauntlets of Might;Molten Core - Lucifron;(preference) If you can't afford Edgemaster's
-Waist;;19137;Onslaught Girdle;Molten Core - Ragnaros;
-Legs;;16962;Legplates of Wrath;Molten Core - Ragnaros;
+Waist;;19137;Onslaught Girdle;Molten Core - Ragnaros;(preference)
+Waist;;16960;Waistband of Wrath;Blackwing Lair - Vaelastrasz;(preference)
+Legs;;16962;Legplates of Wrath;Molten Core - Ragnaros;(preference)
+Legs;;19855;Bloodsoaked Legplates;Zul'Gurub - Hakkar;(preference)
 Feet;;16965;Sabatons of Wrath;BWL - Broodlord Lashlayer;(preference)
 Feet;;19387;Chromatic Boots;BWL - Chromaggus;(preference)
-Finger;;17063;Band of Accuria;Molten Core - Ragnaros;
-Finger;;19432;Circle of Applied Force;BWL - Flamegor;
-Trinket;;20130;Diamond Flask;Quest - [Voodoo Feathers];
-Trinket;;19406;Drake Fang Talisman;BWL - Ebonroc;
-Trinket;;19431;Styleen's Impeding Scarab;BWL - Flamegor;
+Finger;;17063;Band of Accuria;Molten Core - Ragnaros;(preference)
+Finger;;19432;Circle of Applied Force;BWL - Flamegor;(preference)
+Finger;;19376;Archimtiros' Ring of Reckoning;BWL - Nefarian;(preference)
+Trinket;;19406;Drake Fang Talisman;BWL - Ebonroc;(preference)
+Trinket;;19431;Styleen's Impeding Scarab;BWL - Flamegor;(preference)
+Trinket;;20130;Diamond Flask;Quest - [Voodoo Feathers];(preference)
 Trinket;;11815;Hand of Justice;BRD - General Angerforge;(preference)
 Trinket;;13965;Blackhand's Breadth;UBRS - Quest;(preference)
 Trinket;;17774;Mark of the Chosen;Maraudon - Quest;(preference)
@@ -28,5 +32,5 @@ Weapon;Lucky;19019;Thunderfury, Blessed Blade of the Windseeker;Ride, Thunderfur
 Weapon;Human;19351;Maladath, Runed Blade of the Black Flight;BWL - Broodlord Lashlayer;(preference)
 Weapon;Non-Human;19363;Crul'shorukh, Edge of Chaos;BWL - Nefarian;(preference)
 Shield;;19349;Elementium Reinforced Bulwark;BWL - Chromaggus;
-Ranged;;17072;Blastershot Launcher;Molten Core - Golemagg;(preference)
+Ranged;;17069;Striker's Mark;Molten Core - Magmadar;(preference)
 Ranged;;19368;Dragonbreath Hand Cannon;BWL - Ebenroc;(preference)

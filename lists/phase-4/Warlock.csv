@@ -1,21 +1,22 @@
 Slot;Spec;Item ID;Item Name;Source;Comment
 Head;;19375;Mish'undare, Circlet of the Mind Flayer;BWL - Nefarian;
 Neck;;18814;Choker of the Fire Lord;Molten Core - Ragnaros;
-Shoulder;;23311;Lieutenant Commander's Dreadweave Spaulders;PvP - Rank 10;
 Shoulder;;19370;Mantle of the Blackwing Cabal;BWL - Razorgore The Untamed;
-Back;;19378;Cloak of the Brood Lord;BWL - Nefarian;
-Chest;;16931;Nemesis Robes;BWL - Nefarian;(preference)
-Chest;;19145;Robe of Volatile Power;Molten Core;(preference)
+Back;;19857;Cloak of Consumption;Zul'Gurub - Hakkar;
+Chest;;19682;Bloodvine Vest;Tailoring - BoE;
 Wrist;;19374;Bracers of Arcane Accuracy;BWL - Broodlord Lashlayer;
 Hands;;19407;Ebony Flame Gloves;BWL - Ebonroc;
 Waist;;16933;Nemesis Belt;BWL - Vaelastrasz the Corrupt;(preference)
 Waist;;19136;Mana Igniting Cord;Molten Core;(preference)
-Legs;;16930;Nemesis Leggings;Molten Core - Ragnaros;
-Feet;;23283;Knight-Lieutenant's Dreadweave Walkers;PvP - Rank 10;
-Feet;;16927;Nemesis Boots;BWL - Broodlord Lashlayer;
+Legs;;19683;Bloodvine Leggings;Tailoring - BoE;
+Feet;;19684;Bloodvine Boots;Tailoring - BoE;
 Finger;;19434;Band of Dark Dominion;BWL - Trash;
 Finger;;19403;Band of Forced Concentration;BWL - Ebonroc;
+Finger;;19893;Zanzil's Seal;Zul'Gurub - Mandokir;(preference)
+Finger;;19905;Zanzil's Band;Zul'Gurub - Venoxis;(preference)
 Trinket;;18820;Talisman of Ephemeral Power;Molten Core;
 Trinket;;19379;Neltharion's Tear;BWL - Nefarian;
 Weapon;;19356;Staff of the Shadow Flame;BWL - Nefarian;
-Ranged;;13396;Skul's Ghastly Touch;Stratholme - Skul;
+Weapon;;19347;Claw of Chromaggus;BWL - Chromaggus;(preference)
+Weapon;;19891;Jin'do's Bag of Whammies;Zul'Gurub - Jin'do;(preference)
+Ranged;;19861;Touch of Chaos;Zul'Gurub - Hakkar;
