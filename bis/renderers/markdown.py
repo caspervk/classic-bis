@@ -14,7 +14,7 @@ def render_bis_list(bis_list: BiSList):
             table.append({
                 "Slot": item["Slot"] if i == 0 else "",  # only show slot name for the first item in slot
                 "Spec": item["Spec"],
-                "Item Name": util.wowhead_link(item["Item Name"]),
+                "Item Name": util.wowhead_link(item["Item Name"], item["Item ID"]),
                 "Source": item["Source"],
                 "Comment": item["Comment"],
             })
@@ -28,7 +28,7 @@ def render_master_list(bis_lists: BiSLists, item_priorities: PriorityList):
     table = []
     for item_name, items in all_items.items():
         table.append({
-            "Item Name": util.wowhead_link(item_name),
+            "Item Name": util.wowhead_link(item_name, items[0]["Item ID"]),
             "Source": items[0]["Source"],
             "Classes": ", ".join(sorted({
                 " ".join(filter(None, (i["Spec"], i["class"]))) + ("\\*" if "preference" in i["Comment"].lower() else "")
