@@ -3,7 +3,7 @@
 ## Title: MediBiS
 ## Notes: See https://git.caspervk.net/caspervk/classic-bis.
 ## Author: Caspervk
-## Version: 0.4.2
+## Version: 0.4.3
 
 ## X-License: GNU General Public License v3 or later (GPLv3+)
 
